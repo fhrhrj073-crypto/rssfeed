@@ -6,6 +6,46 @@
       "siteUrl": "https://www.youtube.com/channel/UC4JX40jDee_tINbkjycV4Sg",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=8IpYsnXQ7oQ",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=8IpYsnXQ7oQ",
+          "publishedOn": "2026-11-29T13:00:36.000Z",
+          "wordCount": null,
+          "title": "Claude Can Make Real Video Games Now",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/shorts/ax1bhXoODpI",
+          "author": null,
+          "description": "🔥 What if you could build your own AI Super Employee? We're exploring how AI agents can work for you in our 2-Day Live Masterclass on December 1–2. 🚀Curiou...",
+          "link": "https://www.youtube.com/shorts/ax1bhXoODpI",
+          "publishedOn": "2026-11-29T12:00:21.000Z",
+          "wordCount": 3235,
+          "title": "Masterclass Started From Zero",
+          "imageUrl": "https://i.ytimg.com/vi/ax1bhXoODpI/hq720.jpg?sqp=-oaymwEkCJUDENAFSFryq4qpAxYIARUAAAAAJQAAyEI9AICiQ3gB0AEBovOX_wMOCMOnsNgGGODqBCDgqAE=&rs=AOn4CLDspRrawfCfDJgsOdQMxv9ARuRfDg&usqp=CBU"
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=JH_5BoTFeps",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=JH_5BoTFeps",
+          "publishedOn": "2026-11-28T13:00:32.000Z",
+          "wordCount": null,
+          "title": "The New Coding Roadmap for Beginners (AI Changed Everything)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/shorts/bGGSOS7emXg",
+          "author": null,
+          "description": "🚀 Join the AI Agent Builders community: https://www.skool.com/ai-agent-builders-pro/aboutIs guarding your source code still worth it? Maybe not. If AI can r...",
+          "link": "https://www.youtube.com/shorts/bGGSOS7emXg",
+          "publishedOn": "2026-11-28T12:00:18.000Z",
+          "wordCount": 3889,
+          "title": "Software Is Becoming Open Source",
+          "imageUrl": "https://i.ytimg.com/vi/bGGSOS7emXg/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCF_4lsktU4TPoIbuHNdIxh8axSBg"
+        },
+        {
           "id": "https://www.youtube.com/shorts/JzjLyr9wb8I",
           "author": null,
           "description": "🔥 What if you could build your own AI Super Employee? We're exploring how AI agents can work for you in our 2-Day Live Masterclass on December 1–2. 🚀Curiou...",
@@ -334,46 +374,6 @@
           "wordCount": 3434,
           "title": "AI can do more than just generate text",
           "imageUrl": "https://i.ytimg.com/vi/Z5QpwLqPQm4/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBeqbBdFSgLl_cfgRB7tsvQMQbfBg"
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=Jwos3ibkEeM",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=Jwos3ibkEeM",
-          "publishedOn": "2026-10-31T13:04:08.000Z",
-          "wordCount": null,
-          "title": "Jev Python Tutorial: AI Decisions in 10 Minutes",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/LNu8NAJo62Y",
-          "author": null,
-          "description": "What makes Hermes Agent different from other AI agents? It learns. On the surface it looks like Open Claw, but the difference is the core: Open Claw is a mes...",
-          "link": "https://www.youtube.com/shorts/LNu8NAJo62Y",
-          "publishedOn": "2026-10-31T12:00:03.000Z",
-          "wordCount": 3749,
-          "title": "The AI Agent That Teaches Itself",
-          "imageUrl": "https://i.ytimg.com/vi/LNu8NAJo62Y/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCSrNiMqLVfaDcAZSCAf-WqB2bS9A"
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=f9uAG3AQGWM",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=f9uAG3AQGWM",
-          "publishedOn": "2026-10-30T13:00:35.000Z",
-          "wordCount": null,
-          "title": "How to Build RAG From Scratch in 50 Lines of Python - Full Tutorial",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/NH9jVwWa23Q",
-          "author": null,
-          "description": "Who should actually use Open Claw? Reach for it if you want an assistant you can message like a person and keep simple. Skip it if you want something more co...",
-          "link": "https://www.youtube.com/shorts/NH9jVwWa23Q",
-          "publishedOn": "2026-10-30T12:00:08.000Z",
-          "wordCount": 3618,
-          "title": "The Simplest AI Assistant to Deploy",
-          "imageUrl": "https://i.ytimg.com/vi/NH9jVwWa23Q/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLD4tY56AZJN9H-es9clyMoc0YmqdA"
         }
       ]
     },
@@ -479,6 +479,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuwpzP90g1LuGk6JUNms_AQ",
       "siteUrl": "https://www.youtube.com/channel/UCuwpzP90g1LuGk6JUNms_AQ",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=n07v1YFuhdA",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=n07v1YFuhdA",
+          "publishedOn": "2026-11-29T10:44:05.000Z",
+          "wordCount": null,
+          "title": "Hermes Agent Hostinger VPS Setup (Step-by-Step Tutorial)",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=Ns0oMskPuxg",
           "author": null,
@@ -678,16 +688,6 @@
           "wordCount": null,
           "title": "Hostinger WooCommerce Tutorial (2026) - Full Setup Guide",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=Mt91SiQotOU",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=Mt91SiQotOU",
-          "publishedOn": "2026-10-30T13:00:05.000Z",
-          "wordCount": null,
-          "title": "Higgsfield AI Tutorial for Beginners (2026) | Step-by-Step",
-          "imageUrl": null
         }
       ]
     },
@@ -696,6 +696,26 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA",
       "siteUrl": "https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA",
       "articles": [
+        {
+          "id": "https://www.youtube.com/shorts/wLnslF65GWU",
+          "author": null,
+          "description": "Join My Newsletter for Regular AI Updates 👇🏼https://forwardfuture.comMy Links 🔗👉🏻 X: https://x.com/matthewberman👉🏻 Forward Future X: https://x.com/for...",
+          "link": "https://www.youtube.com/shorts/wLnslF65GWU",
+          "publishedOn": "2026-11-29T17:56:35.000Z",
+          "wordCount": 4039,
+          "title": "AI Thinks More Like You Than You Realize...",
+          "imageUrl": "https://i.ytimg.com/vi/wLnslF65GWU/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAAAAJQAAyEI9AICiQ3gBuALzGA==&rs=AOn4CLDfeK2A3h95tJHQ14KoAFhlsEwK3w"
+        },
+        {
+          "id": "https://www.youtube.com/shorts/OvaETEQqxDA",
+          "author": null,
+          "description": "Join My Newsletter for Regular AI Updates 👇🏼https://forwardfuture.comMy Links 🔗👉🏻 X: https://x.com/matthewberman👉🏻 Forward Future X: https://x.com/for...",
+          "link": "https://www.youtube.com/shorts/OvaETEQqxDA",
+          "publishedOn": "2026-11-28T22:25:59.000Z",
+          "wordCount": 4318,
+          "title": "Gemini 4 Neon is ridiculous...",
+          "imageUrl": "https://i.ytimg.com/vi/OvaETEQqxDA/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAAVCuvn7x52gyps2FujlMY3OGP1A"
+        },
         {
           "id": "https://www.youtube.com/shorts/ZGX2NLLLYkY",
           "author": null,
@@ -995,16 +1015,6 @@
           "wordCount": null,
           "title": "They did it...",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/shorts/IrgQdsxzRa4",
-          "author": null,
-          "description": "Join My Newsletter for Regular AI Updates 👇🏼https://forwardfuture.comMy Links 🔗👉🏻 X: https://x.com/matthewberman👉🏻 Forward Future X: https://x.com/for...",
-          "link": "https://www.youtube.com/shorts/IrgQdsxzRa4",
-          "publishedOn": "2026-10-29T19:05:33.000Z",
-          "wordCount": 3501,
-          "title": "Two AI bots for spam calls and data privacy",
-          "imageUrl": "https://i.ytimg.com/vi/IrgQdsxzRa4/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCMrlA7BAx5IvhX4njHzMOcWJp5RA"
         }
       ]
     },
@@ -1013,6 +1023,36 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcQA-MzQxCvET1S-BekQdAA",
       "siteUrl": "https://www.youtube.com/channel/UCcQA-MzQxCvET1S-BekQdAA",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=KvSVCMjZp1s",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=KvSVCMjZp1s",
+          "publishedOn": "2026-11-30T03:30:22.000Z",
+          "wordCount": null,
+          "title": "祖克柏 3 小時訪談「六大猛料」真相！逐筆查核：白宮施壓、蘋果獲利翻倍、CIA 破加密、歐盟 300 億罰單",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/shorts/8AfuNRq7vdg",
+          "author": null,
+          "description": "全球首富馬斯克直接開嗆圖靈獎大師楊立坤：「他真的沒有那麼聰明！」💥2026 年 11 月 29 日爆發的這場星際算力物理大戰，起因是楊立坤在 LinkedIn 發文潑冷水，稱馬斯克的 1 兆瓦太空資料中心「等於發射超過 100 萬座國際太空站」，還不如蓋核電廠。沒想到 2 小時後，已經把 NVIDIA H100...",
+          "link": "https://www.youtube.com/shorts/8AfuNRq7vdg",
+          "publishedOn": "2026-11-29T09:32:25.000Z",
+          "wordCount": 4115,
+          "title": "馬斯克開嗆楊立坤「沒那麼聰明」！1 兆瓦太空算力竟算錯 6.3 倍？ #Shorts",
+          "imageUrl": "https://i.ytimg.com/vi/8AfuNRq7vdg/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gBovOX_wMOCNjQsNgGGODqBCDgqAE=&rs=AOn4CLDdAxNicHU6oWctdBrLRLHPvdiMsg&usqp=CBU"
+        },
+        {
+          "id": "https://www.youtube.com/shorts/F78GOQmRWv4",
+          "author": null,
+          "description": "韓國實況主直播打開 iPhone Duo，內螢幕當場壞給全場看！😱韓國一位實況主在直播中打開 iPhone Duo，內螢幕當場出現亮線和黑塊，全被觀眾看到。這已經不是第一台了。✅ 開賣首日（10/23）就有澳洲用戶拿到手 6 小時、開合不到 20 次，內螢幕沿著鉸鏈裂開✅ 網路上的故障影片幾乎都壞在同一個地方：...",
+          "link": "https://www.youtube.com/shorts/F78GOQmRWv4",
+          "publishedOn": "2026-11-29T03:39:32.000Z",
+          "wordCount": 4331,
+          "title": "韓國實況主直播打開 iPhone Duo，內螢幕當場壞給全場看！#Shorts",
+          "imageUrl": "https://i.ytimg.com/vi/F78GOQmRWv4/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBWc9_830drZoCWJVl0U5-nS0crNQ"
+        },
         {
           "id": "https://www.youtube.com/shorts/4tWsoEpnCIY",
           "author": null,
@@ -1402,16 +1442,6 @@
           "wordCount": null,
           "title": "《機動警察》迷看了會瘋！ 真的可以操控的 PATLABOR LAB 1：1 英格蘭姆駕駛體驗",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=Dj-MKwcCVVw",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=Dj-MKwcCVVw",
-          "publishedOn": "2026-10-31T04:08:36.000Z",
-          "wordCount": null,
-          "title": "竟有這麼多缺點！？首款摺疊 iPhone Duo 開箱實測：我覺得蘋果這次翻車了",
-          "imageUrl": null
         }
       ]
     },
@@ -1420,6 +1450,36 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwew_LjtIVo_MTwHM6ILNog",
       "siteUrl": "https://www.youtube.com/channel/UCwew_LjtIVo_MTwHM6ILNog",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=_WJ2Ki_quCg",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=_WJ2Ki_quCg",
+          "publishedOn": "2026-11-30T00:51:32.000Z",
+          "wordCount": null,
+          "title": "AI 股是泡沫嗎？黃仁勳談 AI 客戶，我看誰會繼續付錢",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/shorts/_72Rblp4AK4",
+          "author": null,
+          "description": "用 AI 做的動畫，別人一看就覺得很廉價？花時間做出來，別人看一眼就滑走。我現在做蠟筆長片，會在開工前先過這三關。第一關先把腳本打磨好，寫下觀眾點進來想問的那句，接著用白話回答，細節後面再補。第二關，先看三十秒樣片。沒先看就出整支，畫面一醜，就得整支重算。第三關，角色和場景存成素材庫。現在可以沿用的有 138 筆...",
+          "link": "https://www.youtube.com/shorts/_72Rblp4AK4",
+          "publishedOn": "2026-11-29T05:30:23.000Z",
+          "wordCount": 3858,
+          "title": "AI 做的動畫怎麼做才不廉價？開工前先過三關｜我做蠟筆長片的固定流程",
+          "imageUrl": "https://i.ytimg.com/vi/_72Rblp4AK4/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDnc4K98Yh-8-PnttVSia4XZTS19w"
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=vhVV8w-2v4o",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=vhVV8w-2v4o",
+          "publishedOn": "2026-11-29T01:39:30.000Z",
+          "wordCount": null,
+          "title": "2008 金融海嘯到底是怎麼爆的？一次看懂這場全世界一起出事的危機｜從美國房貸、雷曼倒閉到台灣無薪假",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=WQ0RzPNNXoE",
           "author": null,
@@ -2426,36 +2486,6 @@
           "wordCount": null,
           "title": "2026年11月1日｜24小時世界AI新聞台-重溫｜Mistral Large 4開放權重、Pika H3 Flex、Wabi融資",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=QIPU5GIrahA",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=QIPU5GIrahA",
-          "publishedOn": "2026-10-31T00:00:30.000Z",
-          "wordCount": null,
-          "title": "2026年10月31日｜24小時世界AI新聞台-重溫｜Gemini 4 Carbon、XREAL Aura、香港 Clover",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=hWNYFS5wk2E",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=hWNYFS5wk2E",
-          "publishedOn": "2026-10-30T08:34:03.000Z",
-          "wordCount": null,
-          "title": "🔴 AI新聞直播｜24小時 世界AI新聞台：過去24小時重點消息，每小時更新輪播｜廣東話",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=7Y6VgevJZlY",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=7Y6VgevJZlY",
-          "publishedOn": "2026-10-30T00:00:39.000Z",
-          "wordCount": null,
-          "title": "2026年10月30日｜24小時世界AI新聞台-重溫｜ANYmal X 交付、Genie 4 世界模型、Liquid LFM3",
-          "imageUrl": null
         }
       ]
     },
@@ -2491,6 +2521,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTPhGcD_get0sdECVEBYpvw",
       "siteUrl": "https://www.youtube.com/channel/UCTPhGcD_get0sdECVEBYpvw",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=_X72qMhgVm8",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=_X72qMhgVm8",
+          "publishedOn": "2026-11-29T11:00:39.000Z",
+          "wordCount": null,
+          "title": "91APP、永豐銀行、外交部都被駭：是 AI 造成的嗎？工程師看官方文件",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=w4a3bnBcAhI",
           "author": null,
@@ -2810,16 +2850,6 @@
           "wordCount": null,
           "title": "Git & GitHub 新手教學｜安裝、上傳專案、兩台電腦同步，用 VS Code 點按鈕不用背指令",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=E4RB4Ee7Y3E",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=E4RB4Ee7Y3E",
-          "publishedOn": "2026-10-30T03:25:51.000Z",
-          "wordCount": null,
-          "title": "我用 Silver 重做了自己的官網｜ZEDOTECH 官網改造",
-          "imageUrl": null
         }
       ]
     },
@@ -2851,6 +2881,38 @@
       "feedUrl": "https://www.lennysnewsletter.com/feed",
       "siteUrl": "https://www.lennysnewsletter.com",
       "articles": [
+        {
+          "id": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+          "author": "Lenny Rachitsky",
+          "description": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
+          "link": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+          "publishedOn": "2026-11-29T13:31:32.000Z",
+          "wordCount": null,
+          "title": "Coding is solved—now what do we do? | Simon Willison",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://api.substack.com/feed/podcast/225548309/71d8275eeec412027acf9c647a26c592.mp3",
+            "length": "0",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "author": "Kiyani",
+          "description": "Community Wisdom 307",
+          "link": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "publishedOn": "2026-11-28T21:00:32.000Z",
+          "wordCount": null,
+          "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!KxHU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ca8352-9571-4b81-b041-52374176f4fc_2912x1456.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!KxHU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ca8352-9571-4b81-b041-52374176f4fc_2912x1456.png"
+        },
         {
           "id": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude",
           "author": "Claire Vo",
@@ -3170,22 +3232,6 @@
             "type": "audio/mpeg"
           },
           "imageUrl": null
-        },
-        {
-          "id": "https://www.lennysnewsletter.com/p/community-wisdom-the-biggest-sources",
-          "author": "Kiyani",
-          "description": "Community Wisdom 304",
-          "link": "https://www.lennysnewsletter.com/p/community-wisdom-the-biggest-sources",
-          "publishedOn": "2026-10-31T16:14:41.000Z",
-          "wordCount": null,
-          "title": "🧠 Community Wisdom: The biggest sources of interruptions for PMs, hiring junior PMs with case studies vs. behavioral interviews, building a product harness for AI-driven development, and more",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!KxHU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ca8352-9571-4b81-b041-52374176f4fc_2912x1456.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!KxHU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ca8352-9571-4b81-b041-52374176f4fc_2912x1456.png"
         }
       ]
     },
@@ -3194,6 +3240,22 @@
       "feedUrl": "https://www.thebignewsletter.com/feed",
       "siteUrl": "https://www.thebignewsletter.com",
       "articles": [
+        {
+          "id": "https://www.thebignewsletter.com/p/monopoly-round-up-how-the-ai-bubble",
+          "author": "Lee Hepner",
+          "description": "As AI wreaks havoc on markets and our politics, the Federal Reserve, like many other institutions, is privatizing governance over a technology it has lost interest in understanding.",
+          "link": "https://www.thebignewsletter.com/p/monopoly-round-up-how-the-ai-bubble",
+          "publishedOn": "2026-11-30T04:23:22.000Z",
+          "wordCount": null,
+          "title": "Monopoly Round-Up: How the AI Bubble Put the Federal Reserve Into Crisis",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!WIp4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feabfcc85-4508-4f4c-b363-db2731c3d800_576x402.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!WIp4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feabfcc85-4508-4f4c-b363-db2731c3d800_576x402.png"
+        },
         {
           "id": "https://www.thebignewsletter.com/p/the-week-the-oligarchs-declared-war",
           "author": "Matt Stoller",
@@ -3321,38 +3383,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://substackcdn.com/image/fetch/$s_!VKLW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc1ba9bb-84ca-4316-a016-87bb5965c2b1_487x353.png"
-        },
-        {
-          "id": "https://www.thebignewsletter.com/p/why-anthropics-filing-crushed-tech",
-          "author": "Matt Stoller",
-          "description": "The trillion dollar Anthropic IPO will enrich Google and Amazon, who are ostensibly competitors. How does that make sense? It doesn’t, unless Anthropic is four flailing monopolies in a trench coat.",
-          "link": "https://www.thebignewsletter.com/p/why-anthropics-filing-crushed-tech",
-          "publishedOn": "2026-10-31T12:10:43.000Z",
-          "wordCount": null,
-          "title": "Anthropic Isn't Just a Company, It's a Payoff",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!ZgR_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37133ce1-424f-47a3-a941-9ca5017b2df7_1694x490.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!ZgR_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37133ce1-424f-47a3-a941-9ca5017b2df7_1694x490.png"
-        },
-        {
-          "id": "https://www.thebignewsletter.com/p/a-world-without-employees-why-doordash",
-          "author": "Lee Hepner",
-          "description": "It’s not just AI eliminating the idea of jobs. It’s the gig economy.",
-          "link": "https://www.thebignewsletter.com/p/a-world-without-employees-why-doordash",
-          "publishedOn": "2026-10-29T21:33:24.000Z",
-          "wordCount": null,
-          "title": "DoorDash's $17B Acquisition of Instacart Points to a World Without Employees",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!cMrW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26734bf8-8245-4277-84b0-2ecc3898acc4_738x415.jpeg",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!cMrW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26734bf8-8245-4277-84b0-2ecc3898acc4_738x415.jpeg"
         }
       ]
     },
@@ -3361,6 +3391,38 @@
       "feedUrl": "https://www.thevccorner.com/feed",
       "siteUrl": "https://www.thevccorner.com",
       "articles": [
+        {
+          "id": "https://www.thevccorner.com/p/sierra-hits-a-30b-valuation-nvidia",
+          "author": "Ruben Dominguez",
+          "description": "Sierra’s $1.75B round, Nvidia’s neolab bets and the funds, jobs and deals that moved venture this week.",
+          "link": "https://www.thevccorner.com/p/sierra-hits-a-30b-valuation-nvidia",
+          "publishedOn": "2026-11-29T15:12:35.000Z",
+          "wordCount": null,
+          "title": "Sierra Hits a $30B Valuation💰, Nvidia Backs 48 AI Neolabs🧠, Chip Sales Head for $1.5T📈",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!wc3h!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e11b025-9a9f-4a81-ba47-8b99f26d5432_880x1090.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!wc3h!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e11b025-9a9f-4a81-ba47-8b99f26d5432_880x1090.png"
+        },
+        {
+          "id": "https://www.thevccorner.com/p/operator-investors-list-founder-vcs-angels",
+          "author": "Ruben Dominguez",
+          "description": "110 US and 43 European investors who built companies before writing checks, with founder outcome, stage, sectors, route in and a six-step pitch routine.",
+          "link": "https://www.thevccorner.com/p/operator-investors-list-founder-vcs-angels",
+          "publishedOn": "2026-11-28T15:49:49.000Z",
+          "wordCount": null,
+          "title": "153 VCs and Angels Who Built Companies First: The Operator Investor Database",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substack-post-media.s3.amazonaws.com/public/images/7dbc63ae-599c-4d29-b2a0-49d40fce1c68_1456x816.jpeg",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/7dbc63ae-599c-4d29-b2a0-49d40fce1c68_1456x816.jpeg"
+        },
         {
           "id": "https://www.thevccorner.com/p/european-tech-atomico-interview",
           "author": "Ruben Dominguez",
@@ -3824,38 +3886,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/ef0c349d-4be7-4aaf-8046-1104e87ad465_2912x1632.jpeg"
-        },
-        {
-          "id": "https://www.thevccorner.com/p/global-vc-funding-750b-q3-2026-weekly-recap",
-          "author": "Ruben Dominguez",
-          "description": "Another week, another pulse check on Tech.",
-          "link": "https://www.thevccorner.com/p/global-vc-funding-750b-q3-2026-weekly-recap",
-          "publishedOn": "2026-10-30T20:54:47.000Z",
-          "wordCount": null,
-          "title": "Global VC Hits $750B💰, AI Raises $519B📈, a $200 Claude Code Team🤖",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substack-post-media.s3.amazonaws.com/public/images/b4efc984-5f9a-4e82-8c04-ee7c551c3b8f_1456x816.jpeg",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/b4efc984-5f9a-4e82-8c04-ee7c551c3b8f_1456x816.jpeg"
-        },
-        {
-          "id": "https://www.thevccorner.com/p/startups-raising-now-october-2026",
-          "author": "Ruben Dominguez",
-          "description": "A bootstrapped fintech with $12.13M in GMV leads the October list. Founders join for free.",
-          "link": "https://www.thevccorner.com/p/startups-raising-now-october-2026",
-          "publishedOn": "2026-10-30T15:00:21.000Z",
-          "wordCount": null,
-          "title": "46 Startups Raising Now, Decks Included",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substack-post-media.s3.amazonaws.com/public/images/41299396-5ab5-45be-88dc-83296ca0dde4_1456x816.jpeg",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/41299396-5ab5-45be-88dc-83296ca0dde4_1456x816.jpeg"
         }
       ]
     },
@@ -3864,6 +3894,26 @@
       "feedUrl": "https://www.theneuron.ai/feed",
       "siteUrl": "https://www.theneuron.ai/",
       "articles": [
+        {
+          "id": "https://www.theneuron.ai/newsletter/schools-are-hiding-google-s-ai-search-answers/",
+          "author": null,
+          "description": "",
+          "link": "https://www.theneuron.ai/newsletter/schools-are-hiding-google-s-ai-search-answers/",
+          "publishedOn": "2026-11-29T18:30:19.402Z",
+          "wordCount": null,
+          "title": "😸 Schools are hiding Google’s AI search answers",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.theneuron.ai/newsletter/the-neuron-academy-dedicated-send-11-28-26/",
+          "author": null,
+          "description": "",
+          "link": "https://www.theneuron.ai/newsletter/the-neuron-academy-dedicated-send-11-28-26/",
+          "publishedOn": "2026-11-28T10:30:08.461Z",
+          "wordCount": null,
+          "title": "The Neuron Academy - Dedicated Send - 11.28.26",
+          "imageUrl": null
+        },
         {
           "id": "https://www.theneuron.ai/newsletter/november-27-friday/",
           "author": null,
@@ -4943,46 +4993,6 @@
           "wordCount": null,
           "title": "😺 Publishers sell ads only AI agents see",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.theneuron.ai/newsletter/the-neuron-academy-dedicated-send-10-31-26/",
-          "author": null,
-          "description": "",
-          "link": "https://www.theneuron.ai/newsletter/the-neuron-academy-dedicated-send-10-31-26/",
-          "publishedOn": "2026-10-31T09:30:08.699Z",
-          "wordCount": null,
-          "title": "The Neuron Academy - Dedicated Send - 10.31.26",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.theneuron.ai/newsletter/mistral-released-a-1t-parameter-open-model/",
-          "author": null,
-          "description": "",
-          "link": "https://www.theneuron.ai/newsletter/mistral-released-a-1t-parameter-open-model/",
-          "publishedOn": "2026-10-30T09:30:10.479Z",
-          "wordCount": null,
-          "title": "😸 Mistral released a 1T-parameter open model",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.theneuron.ai/news/openai-model-spec-chatgpt-human-intent/",
-          "author": null,
-          "description": "OpenAI wants ChatGPT to understand what you mean when your instructions leave something unsaid. Its updated Model Spec explains how remembered preferences should inform responses and when an agent needs permission. The company acknowledges its models don’t fully meet those expectations yet.",
-          "link": "https://www.theneuron.ai/news/openai-model-spec-chatgpt-human-intent/",
-          "publishedOn": "2026-10-30T06:59:15.645Z",
-          "wordCount": null,
-          "title": "OpenAI Wants ChatGPT to Understand What You Mean, Not Just What You Say",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-october-30-2026/",
-          "author": null,
-          "description": "OpenAI tested AI monitors against a previous agent escape; Reddit blamed AI search for lost traffic; Canada backed Cohere; Mistral opened its trillion-parameter model; and Anthropic expanded its science partnerships.",
-          "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-october-30-2026/",
-          "publishedOn": "2026-10-30T04:43:29.144Z",
-          "wordCount": null,
-          "title": "Everything That Happened in AI Today (Friday, October 30, 2026)",
-          "imageUrl": null
         }
       ]
     },
@@ -4991,6 +5001,16 @@
       "feedUrl": "https://towardsdatascience.com/feed",
       "siteUrl": "https://towardsdatascience.com/",
       "articles": [
+        {
+          "id": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/",
+          "author": "Maxell Agustin Aguiran",
+          "description": "Nine promotion histories, a Python replay, and a four-variant prompt with an UNKNOWN option show whether a release assistant tracks state or just reads the last line.\nThe post How to Test LLM State Tracking With a StateBench-Style Deployment Log appeared first on Towards Data Science.",
+          "link": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/",
+          "publishedOn": "2026-11-28T13:00:00.000Z",
+          "wordCount": null,
+          "title": "How to Test LLM State Tracking With a StateBench-Style Deployment Log",
+          "imageUrl": null
+        },
         {
           "id": "https://towardsdatascience.com/speculative-decoding-makes-tool-calls-faster-agents-need-a-cache/",
           "author": "Ankur Tomar",
@@ -5870,76 +5890,6 @@
           "wordCount": null,
           "title": "A Neural Network Learned to Read Digits From Pure Noise",
           "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/how-to-build-bug-free-applications-with-claude-code/",
-          "author": "Eivind Kjosbakken",
-          "description": "Use E2E tests to minimize bugs\nThe post How to Build Bug-Free Applications with Claude Code appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/how-to-build-bug-free-applications-with-claude-code/",
-          "publishedOn": "2026-10-31T16:00:00.000Z",
-          "wordCount": null,
-          "title": "How to Build Bug-Free Applications with Claude Code",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/we-taught-ai-to-answer-questions-who-taught-it-to-change-its-mind/",
-          "author": "Emmimal P Alexander",
-          "description": "When new evidence kills one conclusion, do the decisions built on it change too? I tested six update strategies, then a local model.\nThe post We Taught AI to Answer Questions. Who Taught It to Change Its Mind? appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/we-taught-ai-to-answer-questions-who-taught-it-to-change-its-mind/",
-          "publishedOn": "2026-10-31T14:00:00.000Z",
-          "wordCount": null,
-          "title": "We Taught AI to Answer Questions. Who Taught It to Change Its Mind?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/i-told-an-ai-agent-that-its-wrong-answers-were-right-one-model-believed-me/",
-          "author": "Abdullahi Dattijo",
-          "description": "A research paper claims reward labels barely change how agents learn. I tested that on three models, and one of them did exactly what the wrong labels told it to.\nThe post I Told an AI Agent That Its Wrong Answers Were Right. One Model Believed Me. appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/i-told-an-ai-agent-that-its-wrong-answers-were-right-one-model-believed-me/",
-          "publishedOn": "2026-10-31T12:00:00.000Z",
-          "wordCount": null,
-          "title": "I Told an AI Agent That Its Wrong Answers Were Right. One Model Believed Me.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/pick-a-number-between-1-and-10/",
-          "author": "Spyros Georgopoulos",
-          "description": "A viral tweet says LLMs pick 7 because of gradient descent. The math says it’s more interesting than that.\nThe post Pick a Number Between 1 and 10 appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/pick-a-number-between-1-and-10/",
-          "publishedOn": "2026-10-30T15:30:00.000Z",
-          "wordCount": null,
-          "title": "Pick a Number Between 1 and 10",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/binning-or-feature-selection-which-one-won-us-an-insurance-hackathon/",
-          "author": "Mario Defrance",
-          "description": "For a year, we believed that supervised binning carried our winning entry to an insurance competition. After four seeds per arm and one shared feature set, the credit belongs elsewhere.\nThe post Binning or Feature Selection: Which One Won Us an Insurance Hackathon? appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/binning-or-feature-selection-which-one-won-us-an-insurance-hackathon/",
-          "publishedOn": "2026-10-30T14:00:00.000Z",
-          "wordCount": null,
-          "title": "Binning or Feature Selection: Which One Won Us an Insurance Hackathon?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/your-agents-tools-can-make-decisions-too/",
-          "author": "Shuai Guo",
-          "description": "Decision models as tools: a hands-on guide\nThe post Your Agent’s Tools Can Make Decisions, Too appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/your-agents-tools-can-make-decisions-too/",
-          "publishedOn": "2026-10-30T12:30:00.000Z",
-          "wordCount": null,
-          "title": "Your Agent’s Tools Can Make Decisions, Too",
-          "imageUrl": null
-        },
-        {
-          "id": "https://towardsdatascience.com/claude-code-mods-custom-hooks-to-fix-my-biggest-ai-coding-frustrations/",
-          "author": "Chien Vu Minh",
-          "description": "How I built four Claude Code mods to protect API keys, track plan progress, catch untested code, and monitor context usage — with 135 passing tests and up to 100× less overhead than traditional hooks — and why they can outperform traditional hooks.\nThe post Claude Code Mods: Custom Hooks to Fix My Biggest AI Coding Frustrations appeared first on Towards Data Science.",
-          "link": "https://towardsdatascience.com/claude-code-mods-custom-hooks-to-fix-my-biggest-ai-coding-frustrations/",
-          "publishedOn": "2026-10-30T11:00:00.000Z",
-          "wordCount": null,
-          "title": "Claude Code Mods: Custom Hooks to Fix My Biggest AI Coding Frustrations",
-          "imageUrl": null
         }
       ]
     },
@@ -5954,6 +5904,46 @@
       "feedUrl": "https://uxdesign.cc/feed",
       "siteUrl": "https://uxdesign.cc?source=rss----138adf9c44c---4",
       "articles": [
+        {
+          "id": "https://medium.com/p/c0df05190b66",
+          "author": "Fabricio Teixeira",
+          "description": "",
+          "link": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4",
+          "publishedOn": "2026-11-28T11:48:55.000Z",
+          "wordCount": null,
+          "title": "What working with AI is doing to us",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/d9dc7cec148f",
+          "author": "Matt Jedraszczyk",
+          "description": "My story of building human-led process in design.\nContinue reading on UX Collective »",
+          "link": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f?source=rss----138adf9c44c---4",
+          "publishedOn": "2026-11-28T10:08:00.000Z",
+          "wordCount": null,
+          "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/2060c9e6b093",
+          "author": "Takuma Kakehi",
+          "description": "Japan has over 2,600 registered anniversaries and keeps importing more.\nContinue reading on UX Collective »",
+          "link": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093?source=rss----138adf9c44c---4",
+          "publishedOn": "2026-11-28T10:06:49.000Z",
+          "wordCount": null,
+          "title": "The day after a holiday Japan doesn’t have",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/69752781d066",
+          "author": "Patrizia Bertini",
+          "description": "",
+          "link": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066?source=rss----138adf9c44c---4",
+          "publishedOn": "2026-11-28T10:05:49.000Z",
+          "wordCount": null,
+          "title": "The end of the interface is the beginning of design",
+          "imageUrl": null
+        },
         {
           "id": "https://medium.com/p/956a3954614e",
           "author": "Teisanu Tudor",
@@ -6653,16 +6643,6 @@
           "wordCount": null,
           "title": "Samia Halaby and the Amiga 1000",
           "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/473c7f2ebb94",
-          "author": "Patrick Neeman",
-          "description": "",
-          "link": "https://uxdesign.cc/the-people-using-ai-should-set-its-strategy-473c7f2ebb94?source=rss----138adf9c44c---4",
-          "publishedOn": "2026-10-30T07:06:26.000Z",
-          "wordCount": null,
-          "title": "The people using AI should set its strategy",
-          "imageUrl": null
         }
       ]
     },
@@ -6695,16 +6675,6 @@
           "publishedOn": "2026-11-12T19:00:11.000Z",
           "wordCount": 2338,
           "title": "The Pulse: Details of incident.io’s AI spend",
-          "imageUrl": null
-        },
-        {
-          "id": "6ae30eb2e8571500017259da",
-          "author": "Ivan Klaric",
-          "description": "A month’s worth of security breaches in a single day – will things get worse before they improve?",
-          "link": "https://blog.pragmaticengineer.com/the-pulse-time-to-rethink-software-security-because-of-ai/",
-          "publishedOn": "2026-10-30T16:49:15.000Z",
-          "wordCount": 3784,
-          "title": "The Pulse: Time to rethink software security because of AI?",
           "imageUrl": null
         }
       ]
@@ -7572,126 +7542,6 @@
           "publishedOn": "2026-11-03T02:08:49.000Z",
           "wordCount": null,
           "title": "Why UPDF Might Be the Only Document Tool with AI You Need This Year",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/5b8d6b0b55ab",
-          "author": "Content Tech",
-          "description": "An e-commerce inventory problem shows the difference between generating code, designing a system, and gathering evidence that it behaves…\nContinue reading on Generative AI »",
-          "link": "https://generativeai.pub/ai-can-design-the-architecture-who-verifies-that-it-will-work-5b8d6b0b55ab?source=rss----440100e76000---4",
-          "publishedOn": "2026-10-31T05:32:15.000Z",
-          "wordCount": null,
-          "title": "AI Can Design the Architecture. Who Verifies That It Will Work?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/739b32ecd9c6",
-          "author": "Srikanth Dongala",
-          "description": "",
-          "link": "https://generativeai.pub/the-ultimate-guide-to-llm-fine-tuning-full-fine-tuning-parameter-efficient-fine-tuning-peft-739b32ecd9c6?source=rss----440100e76000---4",
-          "publishedOn": "2026-10-31T05:25:50.000Z",
-          "wordCount": null,
-          "title": "The Ultimate Guide to LLM Fine-Tuning: Full Fine-Tuning, PEFT, LoRA, QLoRA, DoRA & QDoRA",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/b258729b5dfe",
-          "author": "Jim Clyde Monge",
-          "description": "",
-          "link": "https://generativeai.pub/ai-anime-generators-with-fewer-restrictions-chatgpt-grok-and-pixai-tested-b258729b5dfe?source=rss----440100e76000---4",
-          "publishedOn": "2026-10-31T02:16:54.000Z",
-          "wordCount": null,
-          "title": "AI Anime Generators With Fewer Restrictions? ChatGPT, Grok, and PixAI Tested",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/be809fa9fcb9",
-          "author": "Kim Monge",
-          "description": "",
-          "link": "https://generativeai.pub/ai-in-my-20s-i-started-with-interest-not-experience-be809fa9fcb9?source=rss----440100e76000---4",
-          "publishedOn": "2026-10-30T05:43:02.000Z",
-          "wordCount": null,
-          "title": "AI in My 20s: I Started With Interest, Not Experience",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/f3d1b2ca8465",
-          "author": "CodeInsights",
-          "description": "Across 33,000 agent trajectories, 76–80% of failed prompt injections were ignored rather than refused. That means every “0.5% attack…\nContinue reading on Generative AI »",
-          "link": "https://generativeai.pub/the-agent-didnt-resist-the-attack-it-didn-t-notice-f3d1b2ca8465?source=rss----440100e76000---4",
-          "publishedOn": "2026-10-30T05:42:04.000Z",
-          "wordCount": null,
-          "title": "The Agent Didn’t Resist the Attack. It Didn’t Notice.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/237de76e95f0",
-          "author": "DevQuill Insights",
-          "description": "Fewer than 100 characters of instructions. Twenty-three hours per breach. No zero-days. The Reuters numbers that quietly reprice every…\nContinue reading on Generative AI »",
-          "link": "https://generativeai.pub/one-hacker-breached-100-companies-for-5-000-thats-50-a-breach-237de76e95f0?source=rss----440100e76000---4",
-          "publishedOn": "2026-10-30T05:37:53.000Z",
-          "wordCount": null,
-          "title": "One Hacker Breached 100 Companies for $5,000. That’s $50 a Breach.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/54c98991fa32",
-          "author": "Code&future",
-          "description": "AI agents, verification, world models, and persistent memory are pushing AI beyond fluent answers toward systems that can act, check their…\nContinue reading on Generative AI »",
-          "link": "https://generativeai.pub/the-next-big-ai-breakthrough-isnt-about-generating-text-54c98991fa32?source=rss----440100e76000---4",
-          "publishedOn": "2026-10-30T04:17:12.000Z",
-          "wordCount": null,
-          "title": "The Next Big AI Breakthrough Isn’t About Generating Text",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/37cab49f11ec",
-          "author": "Nishkarsh Gupta",
-          "description": "One term, four meanings, and the parts you still own.\nContinue reading on Generative AI »",
-          "link": "https://generativeai.pub/generative-ui-explained-what-designers-still-control-37cab49f11ec?source=rss----440100e76000---4",
-          "publishedOn": "2026-10-30T03:28:16.000Z",
-          "wordCount": null,
-          "title": "Generative UI Explained: What Designers Still Control",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/50933c5ba104",
-          "author": "Milind Divre",
-          "description": "The surprising reason memory bandwidth can matter more than GPU computing power during LLM inference.\nContinue reading on Generative AI »",
-          "link": "https://generativeai.pub/your-gpu-is-fast-so-why-is-your-llm-still-slow-50933c5ba104?source=rss----440100e76000---4",
-          "publishedOn": "2026-10-30T03:22:53.000Z",
-          "wordCount": null,
-          "title": "Your GPU Is Fast. So Why Is Your LLM Still Slow?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/1d3b287fec1c",
-          "author": "Programming with me",
-          "description": "Seven practical Git commands that help you recover lost work, find bugs faster, clean up commits, and avoid overwriting a teammate’s…\nContinue reading on Generative AI »",
-          "link": "https://generativeai.pub/7-git-commands-most-developers-learn-too-late-1d3b287fec1c?source=rss----440100e76000---4",
-          "publishedOn": "2026-10-30T03:16:47.000Z",
-          "wordCount": null,
-          "title": "7 Git Commands Most Developers Learn Too Late",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/4191873249b1",
-          "author": "Guillermo Baigorria",
-          "description": "",
-          "link": "https://generativeai.pub/what-googles-harness%C2%B2-shows-about-improving-an-ai-agent-4191873249b1?source=rss----440100e76000---4",
-          "publishedOn": "2026-10-30T03:15:51.000Z",
-          "wordCount": null,
-          "title": "What Google’s Harness² shows about improving an AI agent",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/d90ccbe73919",
-          "author": "Jim Clyde Monge",
-          "description": "",
-          "link": "https://generativeai.pub/best-uncensored-ai-image-generators-what-four-tools-actually-allow-d90ccbe73919?source=rss----440100e76000---4",
-          "publishedOn": "2026-10-30T02:21:36.000Z",
-          "wordCount": null,
-          "title": "Best “Uncensored” AI Image Generators? What Four Tools Actually Allow",
           "imageUrl": null
         }
       ]
