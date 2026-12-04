@@ -2,10 +2,153 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fhrhrj073-crypto.github.io/rssfeed/index.html</id>
     <title>OpenClaw 學習資源</title>
-    <updated>2026-12-03T22:23:41.858Z</updated>
+    <updated>2026-12-04T11:43:51.427Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://fhrhrj073-crypto.github.io/rssfeed/index.html"/>
     <link rel="self" href="https://fhrhrj073-crypto.github.io/rssfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[黃仁勳聽證會懶人包：3 小時濃縮成 10 分鐘｜他承認了什麼？還有什麼沒證實？]]></title>
+        <id>https://www.youtube.com/watch?v=c57YcjfmWJ0</id>
+        <link href="https://www.youtube.com/watch?v=c57YcjfmWJ0"/>
+        <updated>2026-12-04T11:00:15.000Z</updated>
+        <author>
+            <name>ZEDOTECH</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[😺 Google's health AI skips Wi-Fi]]></title>
+        <id>https://www.theneuron.ai/newsletter/december-4-wednesday/</id>
+        <link href="https://www.theneuron.ai/newsletter/december-4-wednesday/"/>
+        <updated>2026-12-04T09:30:15.194Z</updated>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「貓王還活著嗎」黃仁勳聽證會美國參議員竟問這些蠢問題？]]></title>
+        <id>https://www.youtube.com/watch?v=96jJF0C6HqA</id>
+        <link href="https://www.youtube.com/watch?v=96jJF0C6HqA"/>
+        <updated>2026-12-04T09:08:40.000Z</updated>
+        <author>
+            <name>電腦王阿達</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[黃仁勳在國會有沒有說謊？兩天 15 小時聽證會我幫你整理好了：改口 3 處，查不清的有 5 處｜兩份開場白逐句對過]]></title>
+        <id>https://www.youtube.com/watch?v=1WSlsZG3V7Q</id>
+        <link href="https://www.youtube.com/watch?v=1WSlsZG3V7Q"/>
+        <updated>2026-12-04T08:40:15.000Z</updated>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[常做的小事，想要一個自己的電腦 App？跟 Claude 說一句就裝好]]></title>
+        <id>https://www.youtube.com/shorts/ZwPm_-F7U4k</id>
+        <link href="https://www.youtube.com/shorts/ZwPm_-F7U4k"/>
+        <updated>2026-12-04T08:00:24.000Z</updated>
+        <summary type="html"><![CDATA[以前想把常做的小事做成一個點開就用的 App，得自己架網站、自己打包，大部分人做不到。現在跟 Claude 說一句，就能在 Claude 電腦版裝成桌面上的 App。官方舉的例子有每小時提醒你起來伸展的小程式、依日期幫照片改名的工具，也有人做了開會前用的頁面，定時把行事曆和信件拉進來。之後請 Claude 改功能...]]></summary>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[35B 只用 3B！Qwen4 開源，網友筆電、8 年老卡實測都跑得動｜電腦王阿達]]></title>
+        <id>https://www.youtube.com/shorts/kfIQkjElrlc</id>
+        <link href="https://www.youtube.com/shorts/kfIQkjElrlc"/>
+        <updated>2026-12-04T06:51:11.000Z</updated>
+        <summary type="html"><![CDATA[阿里巴巴 12/4 開源 Qwen4-35B-A3B（MoE，主模型 35B、每 token 約啟用 3B，原生 100 萬 token，Apache 2.0）。整理官方成績、Artificial Analysis 第三方評分，以及 Hacker News、Reddit r/LocalLLaMA 上十幾個社群實測...]]></summary>
+        <author>
+            <name>電腦王阿達</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[James Wise Makes 1 to 3 Investments a Year. Inside Balderton’s System for Picking Them]]></title>
+        <id>https://www.thevccorner.com/p/james-wise-balderton-vc-deals</id>
+        <link href="https://www.thevccorner.com/p/james-wise-balderton-vc-deals"/>
+        <updated>2026-12-04T05:47:45.000Z</updated>
+        <summary type="html"><![CDATA[Part 2 of our Slush interview with the Balderton partner: leading every round, wiring money before incorporation and handing the analysis to AI.]]></summary>
+        <author>
+            <name>Ruben Dominguez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Can AI Really Read Your Thoughts? Inside BrainLLM's Brain-Decoding Experiment]]></title>
+        <id>https://www.theneuron.ai/explainer-articles/brainllm-ai-brain-decoding-mental-privacy/</id>
+        <link href="https://www.theneuron.ai/explainer-articles/brainllm-ai-brain-decoding-mental-privacy/"/>
+        <updated>2026-12-04T05:29:38.849Z</updated>
+        <summary type="html"><![CDATA[Sabi's BrainLLM uses electrical brain signals to interpret aspects of human perception and supply context to AI applications. Here's how the technology works, what its experimental results reveal, and what it could mean for the future of mental privacy.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mistral Built an AI That Can Simulate Car Crashes in Seconds]]></title>
+        <id>https://www.theneuron.ai/news/mistral-crashtral-ai-car-crash-simulation/</id>
+        <link href="https://www.theneuron.ai/news/mistral-crashtral-ai-car-crash-simulation/"/>
+        <updated>2026-12-04T05:22:28.049Z</updated>
+        <summary type="html"><![CDATA[Mistral's first physics foundation model predicts vehicle deformation in seconds. Here's how cheaper simulations could give automotive engineers more freedom to experiment with new vehicle designs.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Everything That Happened in AI Today (Friday, December 4, 2026)]]></title>
+        <id>https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/</id>
+        <link href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/"/>
+        <updated>2026-12-04T04:29:41.887Z</updated>
+        <summary type="html"><![CDATA[Google introduced MedGemma 2 for healthcare; Mistral unveiled an AI model for vehicle crash simulations; DeepSeek reconsidered its open-source strategy; OpenAI reportedly missed revenue targets; and Congress advanced tougher AI chip restrictions.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[讓 Grok Bot 自己上班：20 招從入門到高手，白話講清楚]]></title>
+        <id>https://www.youtube.com/watch?v=KXJXs1x93lY</id>
+        <link href="https://www.youtube.com/watch?v=KXJXs1x93lY"/>
+        <updated>2026-12-04T03:08:20.000Z</updated>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Everything You Need to Know About the “Emergency” AI Situation]]></title>
+        <id>https://www.youtube.com/watch?v=yetJtXkN96M</id>
+        <link href="https://www.youtube.com/watch?v=yetJtXkN96M"/>
+        <updated>2026-12-04T02:28:38.000Z</updated>
+        <author>
+            <name>Matthew Berman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rome Is Burning, and I’m Enjoying It: An Engineer’s Case for AI Optimism]]></title>
+        <id>https://medium.com/p/be5c017519b8</id>
+        <link href="https://generativeai.pub/rome-is-burning-and-im-enjoying-it-an-engineer-s-case-for-ai-optimism-be5c017519b8?source=rss----440100e76000---4"/>
+        <updated>2026-12-04T00:48:04.000Z</updated>
+        <author>
+            <name>Krzyś</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[8 New Advanced AI Terms You Should Know About]]></title>
+        <id>https://medium.com/p/a618b2033021</id>
+        <link href="https://generativeai.pub/8-new-advanced-ai-terms-you-should-know-about-a618b2033021?source=rss----440100e76000---4"/>
+        <updated>2026-12-04T00:37:54.000Z</updated>
+        <summary type="html"><![CDATA[The words AI engineers use every day, explained so you can finally follow along.
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Jim Clyde Monge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026年12月4日｜24小時世界AI新聞台-重溫｜CellGemma、手機AI、Sakana App]]></title>
+        <id>https://www.youtube.com/watch?v=X_8epGHo2OE</id>
+        <link href="https://www.youtube.com/watch?v=X_8epGHo2OE"/>
+        <updated>2026-12-04T00:00:37.000Z</updated>
+        <author>
+            <name>文恩澄 Rannes Man</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Hope lies where autocracies fail]]></title>
         <id>https://medium.com/p/13e7c0fd370b</id>
@@ -7003,191 +7146,6 @@ Continue reading on Generative AI »]]></summary>
         <summary type="html"><![CDATA[Democrats are joyful, the stock market is weirdly higher, and a $400 billion corporation, CVS, just broke itself up trying to get ahead of a new political moment.]]></summary>
         <author>
             <name>Lee Hepner</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[In a world of panic, calm and certainty win]]></title>
-        <id>https://medium.com/p/525c17dd927f</id>
-        <link href="https://uxdesign.cc/in-a-world-of-panic-calm-and-certainty-win-525c17dd927f?source=rss----138adf9c44c---4"/>
-        <updated>2026-11-04T22:13:21.000Z</updated>
-        <author>
-            <name>Dan Maccarone</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI can generate the interface. What makes it worth caring about?]]></title>
-        <id>https://medium.com/p/a5f3a3e81986</id>
-        <link href="https://uxdesign.cc/ai-can-generate-the-interface-what-makes-it-worth-caring-about-a5f3a3e81986?source=rss----138adf9c44c---4"/>
-        <updated>2026-11-04T22:12:46.000Z</updated>
-        <author>
-            <name>Dolphia</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What AI has changed in Design Systems, and what is still up to us]]></title>
-        <id>https://medium.com/p/d4e8e8f4ceb2</id>
-        <link href="https://uxdesign.cc/what-ai-has-changed-in-design-systems-and-what-is-still-up-to-us-d4e8e8f4ceb2?source=rss----138adf9c44c---4"/>
-        <updated>2026-11-04T22:12:09.000Z</updated>
-        <author>
-            <name>Anna Lefour</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude Opus 5.5 is INCREDIBLE at building video games]]></title>
-        <id>https://www.youtube.com/watch?v=q3QhN1Hr8UU</id>
-        <link href="https://www.youtube.com/watch?v=q3QhN1Hr8UU"/>
-        <updated>2026-11-04T21:19:40.000Z</updated>
-        <author>
-            <name>Alex Finn</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[😸 WATCH: Napster Is an AI Company Now. Seriously.]]></title>
-        <id>https://www.theneuron.ai/newsletter/watch-napster-is-an-ai-company-now/</id>
-        <link href="https://www.theneuron.ai/newsletter/watch-napster-is-an-ai-company-now/"/>
-        <updated>2026-11-04T20:05:29.688Z</updated>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The most important paper in AI right now]]></title>
-        <id>https://www.youtube.com/watch?v=j09uV1oAuIo</id>
-        <link href="https://www.youtube.com/watch?v=j09uV1oAuIo"/>
-        <updated>2026-11-04T17:09:34.000Z</updated>
-        <author>
-            <name>Matthew Berman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Computational Analysis of Women’s Suffrage in Historical Newspapers]]></title>
-        <id>https://towardsdatascience.com/a-computational-analysis-of-womens-suffrage-in-historical-newspapers/</id>
-        <link href="https://towardsdatascience.com/a-computational-analysis-of-womens-suffrage-in-historical-newspapers/"/>
-        <updated>2026-11-04T15:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Using 600,546 digitized newspaper pages to measure how suffrage coverage changed from 1890 to 1920
-The post A Computational Analysis of Women’s Suffrage in Historical Newspapers appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Renish Joshi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI’s Pierre deal brings the AI coding fight to GitHub’s doorstep]]></title>
-        <id>https://www.theneuron.ai/news/openai-pierre-deal-github-ai-coding/</id>
-        <link href="https://www.theneuron.ai/news/openai-pierre-deal-github-ai-coding/"/>
-        <updated>2026-11-04T14:06:31.494Z</updated>
-        <summary type="html"><![CDATA[OpenAI’s planned Pierre acquisition follows its unveiling of Pando, a new Git backend. With Cursor and Entire also entering GitHub’s territory, the AI coding race is expanding into the infrastructure where software gets built and reviewed.]]></summary>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Combine Contradictory Filters in DAX]]></title>
-        <id>https://towardsdatascience.com/how-to-combine-contradictory-filters-in-dax/</id>
-        <link href="https://towardsdatascience.com/how-to-combine-contradictory-filters-in-dax/"/>
-        <updated>2026-11-04T14:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Sometimes we need to calculate results based on contradictory filters. Without any action, these filters will lead to an empty result. Let's see how we can improve the data model to make it work.
-The post How to Combine Contradictory Filters in DAX appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Salvatore Cagliari</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Adam Robinson Playbook: How RB2B Reached $10M ARR With One Full-Time Employee]]></title>
-        <id>https://www.thevccorner.com/p/adam-robinson-playbook-bootstrapping-rb2b-10m-arr</id>
-        <link href="https://www.thevccorner.com/p/adam-robinson-playbook-bootstrapping-rb2b-10m-arr"/>
-        <updated>2026-11-04T13:23:29.000Z</updated>
-        <summary type="html"><![CDATA[Adam Robinson walked away from more than 50 VC firms and took RB2B from launch to $10M ARR in 32 months, publishing his numbers as he went. Here is the operating system he left founders.]]></summary>
-        <author>
-            <name>Ruben Dominguez</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The New Job of a Software Engineer (It's Not Writing Code)]]></title>
-        <id>https://www.youtube.com/watch?v=v5FYtD1hy6w</id>
-        <link href="https://www.youtube.com/watch?v=v5FYtD1hy6w"/>
-        <updated>2026-11-04T13:00:38.000Z</updated>
-        <author>
-            <name>Tech With Tim</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Architecting an Understanding Layer for AI-First Systems, and Why It Matters]]></title>
-        <id>https://medium.com/p/db9544e7adef</id>
-        <link href="https://generativeai.pub/architecting-an-understanding-layer-for-ai-first-systems-and-why-it-matters-db9544e7adef?source=rss----440100e76000---4"/>
-        <updated>2026-11-04T12:51:44.000Z</updated>
-        <author>
-            <name>Injamamul Haque Sonet</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Your AI Agent Needs an Identity: The Missing Security Layer in Production Agentic AI]]></title>
-        <id>https://medium.com/p/ed947bad965f</id>
-        <link href="https://generativeai.pub/your-ai-agent-needs-an-identity-the-missing-security-layer-in-production-agentic-ai-ed947bad965f?source=rss----440100e76000---4"/>
-        <updated>2026-11-04T12:34:45.000Z</updated>
-        <summary type="html"><![CDATA[Why autonomous agents need their own identity, least-privilege permissions, short-lived credentials, delegation boundaries, and audit…
-Continue reading on Generative AI »]]></summary>
-        <author>
-            <name>Raj kumar</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Let Decision Models Guide Your Voice Assistant]]></title>
-        <id>https://towardsdatascience.com/let-decision-models-guide-your-voice-assistant/</id>
-        <link href="https://towardsdatascience.com/let-decision-models-guide-your-voice-assistant/"/>
-        <updated>2026-11-04T12:30:00.000Z</updated>
-        <summary type="html"><![CDATA[GPT-Live does the talking. A decision model tracks what’s confirmed and picks what to ask next.
-The post Let Decision Models Guide Your Voice Assistant appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Shuai Guo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[停看聽交易台：AI 評審 Jev 一關一關審交易訊號（模擬示範）#Shorts]]></title>
-        <id>https://www.youtube.com/shorts/n1aSlpR2Sig</id>
-        <link href="https://www.youtube.com/shorts/n1aSlpR2Sig"/>
-        <updated>2026-11-04T12:00:40.000Z</updated>
-        <summary type="html"><![CDATA[停看聽交易台：掃描找訊號、多道濾網先淘汰、Jev AI 評審把關、風控算部位、出場保護，每筆決策都留紀錄。→ 掃描找到訊號，先過突破濾網，再查大盤、財報日和重大經濟數據；價差、成交量、追價過晚，任何一項不合格就淘汰→ 留下的訊號才交給 Jev AI 評審，每筆都要回答固定四個問題，四題全過門檻才放行；Jev 只能...]]></summary>
-        <author>
-            <name>追日Gucci-AI效率革命聯盟</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[pstack｜SpaceX 工程師一個月 2000 張 PR，靠什麼？]]></title>
-        <id>https://www.youtube.com/watch?v=AJXnYz0rV0c</id>
-        <link href="https://www.youtube.com/watch?v=AJXnYz0rV0c"/>
-        <updated>2026-11-04T12:00:38.000Z</updated>
-        <author>
-            <name>追日Gucci-AI效率革命聯盟</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The AI Agent That Writes Its Own Tools]]></title>
-        <id>https://www.youtube.com/shorts/aZ1Ae7vjafk</id>
-        <link href="https://www.youtube.com/shorts/aZ1Ae7vjafk"/>
-        <updated>2026-11-04T12:00:28.000Z</updated>
-        <summary type="html"><![CDATA[What makes Agent Zero different from other AI agents? It gets a full Linux machine inside Docker all to itself, and instead of shipping with a fixed list of ...]]></summary>
-        <author>
-            <name>Tech With Tim</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Civitai Alternatives for Anime Creators]]></title>
-        <id>https://medium.com/p/6ea0573a13bd</id>
-        <link href="https://generativeai.pub/civitai-alternatives-for-anime-creators-6ea0573a13bd?source=rss----440100e76000---4"/>
-        <updated>2026-11-04T11:35:29.000Z</updated>
-        <author>
-            <name>Jim Clyde Monge</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Beyond Classical: A Quantum Approach to Time-Series Prediction]]></title>
-        <id>https://towardsdatascience.com/beyond-classical-a-quantum-approach-to-time-series-prediction/</id>
-        <link href="https://towardsdatascience.com/beyond-classical-a-quantum-approach-to-time-series-prediction/"/>
-        <updated>2026-11-04T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Introducing CoQS-LSTM, a Coherent Quantum Long Short-Term Memory Architecture
-The post Beyond Classical: A Quantum Approach to Time-Series Prediction appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Davinder Singh</name>
         </author>
     </entry>
 </feed>
