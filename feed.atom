@@ -2,10 +2,148 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fhrhrj073-crypto.github.io/rssfeed/index.html</id>
     <title>OpenClaw 學習資源</title>
-    <updated>2026-12-05T04:48:52.245Z</updated>
+    <updated>2026-12-06T04:23:42.460Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://fhrhrj073-crypto.github.io/rssfeed/index.html"/>
     <link rel="self" href="https://fhrhrj073-crypto.github.io/rssfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[同一句話還要跟 AI 講幾次？存成 Skill，下次就不用再講]]></title>
+        <id>https://www.youtube.com/shorts/E4DMUHgVF04</id>
+        <link href="https://www.youtube.com/shorts/E4DMUHgVF04"/>
+        <updated>2026-12-06T04:00:34.000Z</updated>
+        <summary type="html"><![CDATA[跟 AI 講過的要求，換個新對話又要再講一次。先跟它把事情做一次，不對的地方直接改掉，做完說一句「把剛才的做法存成一個 Skill」。片中用會後待辦示範：小文沒說哪天交，AI 自己寫了週五，改成待確認之後，這條規則就留在 Skill 裡。存好再開一個新對話，換一場會議試一次。完整版長片：《大家都在做 AI Age...]]></summary>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026年12月6日｜24小時世界AI新聞台-重溫｜MiniMax M4、Pillowfort、Molmo 3、Bito漏洞]]></title>
+        <id>https://www.youtube.com/watch?v=MGG__VT-NpI</id>
+        <link href="https://www.youtube.com/watch?v=MGG__VT-NpI"/>
+        <updated>2026-12-06T00:00:37.000Z</updated>
+        <author>
+            <name>文恩澄 Rannes Man</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI News: One of the Wildest Weeks of the Year]]></title>
+        <id>https://www.youtube.com/watch?v=nWHyXioJVzQ</id>
+        <link href="https://www.youtube.com/watch?v=nWHyXioJVzQ"/>
+        <updated>2026-12-05T18:34:43.000Z</updated>
+        <author>
+            <name>Matthew Berman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[比特幣崩跌深度解析：冷錢包會歸零嗎？ETF 失血、爆倉真相與三種最壞情境一次算清楚]]></title>
+        <id>https://www.youtube.com/watch?v=slf9uetVt84</id>
+        <link href="https://www.youtube.com/watch?v=slf9uetVt84"/>
+        <updated>2026-12-05T17:40:33.000Z</updated>
+        <author>
+            <name>電腦王阿達</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more]]></title>
+        <id>https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy</id>
+        <link href="https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy"/>
+        <updated>2026-12-05T17:02:08.000Z</updated>
+        <summary type="html"><![CDATA[Community Wisdom 308]]></summary>
+        <author>
+            <name>Kiyani</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Softmax Classifiers Never Say "None" Until You Train on No-Answer Cases]]></title>
+        <id>https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/</id>
+        <link href="https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/"/>
+        <updated>2026-12-05T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[An ablation on 7,537 cases shows a plain softmax with a threshold falls to 61% right decisions, while models trained on no-answer cases reach about 69%.
+The post Why Softmax Classifiers Never Say "None" Until You Train on No-Answer Cases appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Javier Marín Valenzuela</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[點解我從來唔教「十個神級 Prompt」？｜文恩澄｜廣東話]]></title>
+        <id>https://www.youtube.com/shorts/HQqaHSnpA9w</id>
+        <link href="https://www.youtube.com/shorts/HQqaHSnpA9w"/>
+        <updated>2026-12-05T14:41:43.000Z</updated>
+        <summary type="html"><![CDATA[最驚有一日畀 AI 取代，但學 AI 嗰陣，偏偏淨係學一樣換咗任何人撳個掣，都會做到一模一樣嘅嘢。咁你話，究竟邊個勁？我畫一筆，你跟一筆，落堂嗰陣個蘋果係好靚。返到屋企想畫菠蘿，唔通又要上網搵「十個神級菠蘿畫法」？如果我教畫畫，我會同你睇光由邊邊照埋嚟，睇吓菠蘿個殼咁粗、塊葉咁滑，支筆落紙嗰下有咩唔同。我教 AI...]]></summary>
+        <author>
+            <name>文恩澄 Rannes Man</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Urgent Call to Move Encrypted Systems to Post-Quantum Standards]]></title>
+        <id>https://medium.com/p/65ea93f2fa40</id>
+        <link href="https://generativeai.pub/the-urgent-call-to-move-encrypted-systems-to-post-quantum-standards-65ea93f2fa40?source=rss----440100e76000---4"/>
+        <updated>2026-12-05T14:03:44.000Z</updated>
+        <summary type="html"><![CDATA[The NSA says nothing is broken yet, and then tells everyone to hurry anyway.
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Jim Clyde Monge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Robust PCA Needs More Than Covariance: A 0.25° Error Flips the Line]]></title>
+        <id>https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/</id>
+        <link href="https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/"/>
+        <updated>2026-12-05T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Using a 2026 arXiv paper on infinity-Wasserstein PCA, two sensor batches show mean absolute distance, not just variance, decides the worst-case fit.
+The post Why Robust PCA Needs More Than Covariance: A 0.25° Error Flips the Line appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Maxell Agustin Aguiran</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[3 Questions Before Adding Any AI Tool]]></title>
+        <id>https://www.youtube.com/shorts/IUZNxUA3n1w</id>
+        <link href="https://www.youtube.com/shorts/IUZNxUA3n1w"/>
+        <updated>2026-12-05T12:00:21.000Z</updated>
+        <summary type="html"><![CDATA[How do you stop AI tools from quietly draining your budget? Before adding any tool to your agent, ask three questions: what does it return, how big is that r...]]></summary>
+        <author>
+            <name>Tech With Tim</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Neuron Academy - Dedicated Send - 12.05.26]]></title>
+        <id>https://www.theneuron.ai/newsletter/the-neuron-academy-dedicated-send-12-05-26/</id>
+        <link href="https://www.theneuron.ai/newsletter/the-neuron-academy-dedicated-send-12-05-26/"/>
+        <updated>2026-12-05T10:30:09.481Z</updated>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[比特幣血洗摔破 4.2 萬美元！AI 真的能破解比特幣嗎？高點重挫 67% 真相與最壞狀況全解析]]></title>
+        <id>https://www.youtube.com/shorts/LTzFbuN9bIs</id>
+        <link href="https://www.youtube.com/shorts/LTzFbuN9bIs"/>
+        <updated>2026-12-05T10:23:08.000Z</updated>
+        <summary type="html"><![CDATA[比特幣這波真的血洗了！截至 2026 年 12 月 5 日下午，短短一週暴跌超過 25%，早上 Coinbase 盤中最低更直接插針到 41,679 美元（Bitstamp 41,666 美元），從去年 10 月的 12.6 萬美元歷史高點重挫 67%，等於每顆直接蒸發一台 270 萬台幣的豪車！社群都在瘋傳「A...]]></summary>
+        <author>
+            <name>電腦王阿達</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI 助手越開越多，怎麼反而更累？Anthropic 工程師改做 Skill]]></title>
+        <id>https://www.youtube.com/shorts/YDlrCRTeVvE</id>
+        <link href="https://www.youtube.com/shorts/YDlrCRTeVvE"/>
+        <updated>2026-12-05T08:00:35.000Z</updated>
+        <summary type="html"><![CDATA[寫文案開一個 AI 助手，回客戶再開一個，整理會議又開一個，開到最後，光是記得哪個會做什麼就很累。做 Claude 的公司 Anthropic，有兩位工程師上台說，他們不再替每件事做一個新助手，改做 Skill。把它想成工作手冊：同事一位就夠，手冊可以很多本，碰到什麼事，就翻哪一本。完整版長片：《大家都在做 AI...]]></summary>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Everything Looked Fine. My Distributed Training Runtime Wasn’t.]]></title>
+        <id>https://medium.com/p/6afd5f313158</id>
+        <link href="https://generativeai.pub/everything-looked-fine-my-distributed-training-runtime-wasnt-6afd5f313158?source=rss----440100e76000---4"/>
+        <updated>2026-12-05T04:39:56.000Z</updated>
+        <author>
+            <name>Min Htet Myet (Mattral)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[號稱最安全的貨幣基金，2008 年也跌破 1 塊：1 塊錢剩 9 毛 7｜金融海嘯]]></title>
         <id>https://www.youtube.com/shorts/k-JUaxisqSk</id>
@@ -6880,225 +7018,6 @@ Continue reading on Generative AI »]]></summary>
 The post How to Measure AI Adoption, Performance, and ROI With 12 KPIs appeared first on Towards Data Science.]]></summary>
         <author>
             <name>Weiwei Hu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Manage Python Environments with uv Instead of venv and pip]]></title>
-        <id>https://towardsdatascience.com/how-to-manage-python-environments-with-uv-instead-of-venv-and-pip/</id>
-        <link href="https://towardsdatascience.com/how-to-manage-python-environments-with-uv-instead-of-venv-and-pip/"/>
-        <updated>2026-11-06T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A side-by-side walkthrough of venv plus pip and uv init, uv add, uv run, and uv sync, with a lockfile that recreates the project on another machine.
-The post How to Manage Python Environments with uv Instead of venv and pip appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Sara A. Metwalli</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Learn 99% of Codex in One Video]]></title>
-        <id>https://www.youtube.com/watch?v=oBvuhcdSsuw</id>
-        <link href="https://www.youtube.com/watch?v=oBvuhcdSsuw"/>
-        <updated>2026-11-06T13:56:35.000Z</updated>
-        <author>
-            <name>Tech With Tim</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Build Your First Multi-Tool AI Agent with Ollama and Python]]></title>
-        <id>https://towardsdatascience.com/build-your-first-multi-tool-ai-agent-with-ollama-and-python/</id>
-        <link href="https://towardsdatascience.com/build-your-first-multi-tool-ai-agent-with-ollama-and-python/"/>
-        <updated>2026-11-06T13:30:00.000Z</updated>
-        <summary type="html"><![CDATA[AI Agents for Beginners, Part 2: The agent picks between three database tools, uses each result to choose its next call, and stops at an eight-turn circuit-breaker if it gets stuck.
-The post Build Your First Multi-Tool AI Agent with Ollama and Python appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Thomas Reid</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Open Source AI Software Engineer]]></title>
-        <id>https://www.youtube.com/shorts/s1EPftuxlAo</id>
-        <link href="https://www.youtube.com/shorts/s1EPftuxlAo"/>
-        <updated>2026-11-06T12:00:25.000Z</updated>
-        <summary type="html"><![CDATA[What can an AI software engineer actually do? OpenHands (formerly OpenDevin) is the one agent built specifically for coding, and it works right inside your e...]]></summary>
-        <author>
-            <name>Tech With Tim</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Give Your Python AI Agent Persistent Memory with One JSON File]]></title>
-        <id>https://towardsdatascience.com/give-your-python-ai-agent-persistent-memory-with-one-json-file/</id>
-        <link href="https://towardsdatascience.com/give-your-python-ai-agent-persistent-memory-with-one-json-file/"/>
-        <updated>2026-11-06T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Three Python classes, an OpenRouter key, and gpt-4.1-mini give the agent a calculator, a stub web search, and conversation recall that survives restarts.
-The post Give Your Python AI Agent Persistent Memory with One JSON File appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Mahnoor Javed</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Your AI Model Has an Expiration Date. Your Architecture Shouldn’t.]]></title>
-        <id>https://medium.com/p/89d95e4d2630</id>
-        <link href="https://generativeai.pub/your-ai-model-has-an-expiration-date-your-architecture-shouldnt-89d95e4d2630?source=rss----440100e76000---4"/>
-        <updated>2026-11-06T10:24:09.000Z</updated>
-        <author>
-            <name>Pradeep Kumar Muthukamatchi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ChatGPT 會做 GIF 了！GPT-Image-2.6 繁中也全對 #shorts]]></title>
-        <id>https://www.youtube.com/shorts/mtfpV4rx7e8</id>
-        <link href="https://www.youtube.com/shorts/mtfpV4rx7e8"/>
-        <updated>2026-11-06T10:15:36.000Z</updated>
-        <summary type="html"><![CDATA[OpenAI Images 2.6（GPT-Image-2.6）實測：GIF 動畫、繁中海報、只改日期、角色一致性。完整 6 題實測看長片 👉 https://youtu.be/WE4f3se7wWA（海報為虛構活動，僅為測試）━━━━━━━━━━━━━━每天 18:00，用工程師的角度看懂一則 AI 熱點，還...]]></summary>
-        <author>
-            <name>ZEDOTECH</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[😺 OpenAI released GPT-6 Cyber, a hacking AI]]></title>
-        <id>https://www.theneuron.ai/newsletter/openai-released-gpt-6-cyber-a-hacking-ai/</id>
-        <link href="https://www.theneuron.ai/newsletter/openai-released-gpt-6-cyber-a-hacking-ai/"/>
-        <updated>2026-11-06T10:00:08.603Z</updated>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Trump's New Super Intelligence Task Force Has Two Very Different Jobs]]></title>
-        <id>https://www.theneuron.ai/news/doj-super-intelligence-task-force-explained/</id>
-        <link href="https://www.theneuron.ai/news/doj-super-intelligence-task-force-explained/"/>
-        <updated>2026-11-06T07:19:27.613Z</updated>
-        <summary type="html"><![CDATA[The DOJ's new Super Intelligence Task Force will coordinate AI-related prosecutions while also challenging certain state AI laws. Here's what its responsibilities mean for AI companies.]]></summary>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pika turns images and sound into an editable video]]></title>
-        <id>https://www.youtube.com/shorts/_CQ2QEI63o8</id>
-        <link href="https://www.youtube.com/shorts/_CQ2QEI63o8"/>
-        <updated>2026-11-06T07:12:53.000Z</updated>
-        <summary type="html"><![CDATA[Join My Newsletter for Regular AI Updates 👇🏼https://forwardfuture.comMy Links 🔗👉🏻 X: https://x.com/matthewberman👉🏻 Forward Future X: https://x.com/for...]]></summary>
-        <author>
-            <name>Matthew Berman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude Can Now Read Your Bank Accounts. How Private Is Your Financial Data?]]></title>
-        <id>https://www.theneuron.ai/news/claude-bank-accounts-financial-data-privacy/</id>
-        <link href="https://www.theneuron.ai/news/claude-bank-accounts-financial-data-privacy/"/>
-        <updated>2026-11-06T06:45:04.342Z</updated>
-        <summary type="html"><![CDATA[Claude can now analyze your bank transactions through Plaid. Anthropic promises read-only access and limits on AI training, but disconnecting your bank doesn't erase financial information from previous chats.]]></summary>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[$2.5 Trillion Wiped Out as Wall Street Panics Over AI Slowdown Fears]]></title>
-        <id>https://medium.com/p/145dcc2ba0d8</id>
-        <link href="https://generativeai.pub/2-5-trillion-wiped-out-as-wall-street-panics-over-ai-slowdown-fears-145dcc2ba0d8?source=rss----440100e76000---4"/>
-        <updated>2026-11-06T06:20:58.000Z</updated>
-        <summary type="html"><![CDATA[Nasdaq suffers its worst crash since April 2025.
-Continue reading on Generative AI »]]></summary>
-        <author>
-            <name>Jim Clyde Monge</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Everything That Happened in AI Today (Friday, November 6, 2026)]]></title>
-        <id>https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-6-2026/</id>
-        <link href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-november-6-2026/"/>
-        <updated>2026-11-06T05:33:56.961Z</updated>
-        <summary type="html"><![CDATA[Independent researchers say Anthropic's AI development is accelerating at roughly twice its previous pace, but key evidence remains redacted. Meanwhile, OpenAI released GPT-6 Cyber, Google faced growing resistance to data centers, and Claude gained access to personal financial accounts.]]></summary>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI's GPT-6 Cyber Can Hack Better. Can It Stay Within the Rules?]]></title>
-        <id>https://www.theneuron.ai/news/openais-gpt-6-cyber-can-hack-better-can-it-stay-within-the-rules/</id>
-        <link href="https://www.theneuron.ai/news/openais-gpt-6-cyber-can-hack-better-can-it-stay-within-the-rules/"/>
-        <updated>2026-11-06T04:57:47.079Z</updated>
-        <summary type="html"><![CDATA[OpenAI's GPT-6 Cyber can develop working exploits and shows major improvements in following authorized testing boundaries. But its safety results vary across benchmarks, raising questions about how model training, access restrictions, and external controls will work together in real deployments.]]></summary>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[TESLA Model Y 新車入手必買配件！]]></title>
-        <id>https://www.youtube.com/shorts/7QHZFa19414</id>
-        <link href="https://www.youtube.com/shorts/7QHZFa19414"/>
-        <updated>2026-11-06T04:37:37.000Z</updated>
-        <summary type="html"><![CDATA[官網：https://4tsla.cc/g/537說到特斯拉最該買的車輛配件之一，絕對就是地墊啦，原廠附贈的非常沒有質感且不防水，如果翻倒飲料沒處理好可能造成車廂內生鏽發霉且不好清理，個人推薦 4TSLA 家的 3D 卡固立體腳踏墊系列，價格不貴且可以自行選擇要買哪些區域，不管你的特斯拉是哪一款，踏墊的錢不要省。]]></summary>
-        <author>
-            <name>電腦王阿達</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Berrypicking still beats the single answer for search, even in the world of AI]]></title>
-        <id>https://medium.com/p/6d7174099500</id>
-        <link href="https://uxdesign.cc/berrypicking-still-beats-the-single-answer-for-search-even-in-the-world-of-ai-6d7174099500?source=rss----138adf9c44c---4"/>
-        <updated>2026-11-06T04:13:24.000Z</updated>
-        <author>
-            <name>Patrick Neeman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Native is a floor, not a ceiling]]></title>
-        <id>https://medium.com/p/09bc4f27ddce</id>
-        <link href="https://uxdesign.cc/native-is-a-floor-not-a-ceiling-09bc4f27ddce?source=rss----138adf9c44c---4"/>
-        <updated>2026-11-06T04:12:29.000Z</updated>
-        <author>
-            <name>Mathieu Poli</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Coding Didn’t Become Everyone’s Job. Reviewing Did.]]></title>
-        <id>https://medium.com/p/8912a03c7686</id>
-        <link href="https://generativeai.pub/coding-didnt-become-everyone-s-job-reviewing-did-8912a03c7686?source=rss----440100e76000---4"/>
-        <updated>2026-11-06T01:46:29.000Z</updated>
-        <summary type="html"><![CDATA[I ship front-end with Claude Code and barely type code anymore. Most of my day goes into reading what it wrote.
-Continue reading on Generative AI »]]></summary>
-        <author>
-            <name>Koyote Wrakoon</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI identified Breakout from 17,253 numbers]]></title>
-        <id>https://www.youtube.com/shorts/F4i_-wbmhC8</id>
-        <link href="https://www.youtube.com/shorts/F4i_-wbmhC8"/>
-        <updated>2026-11-06T00:32:37.000Z</updated>
-        <summary type="html"><![CDATA[Join My Newsletter for Regular AI Updates 👇🏼https://forwardfuture.comMy Links 🔗👉🏻 X: https://x.com/matthewberman👉🏻 Forward Future X: https://x.com/for...]]></summary>
-        <author>
-            <name>Matthew Berman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A 4B AI model that creates 3D game assets]]></title>
-        <id>https://www.youtube.com/shorts/hu1YDJZYGTc</id>
-        <link href="https://www.youtube.com/shorts/hu1YDJZYGTc"/>
-        <updated>2026-11-05T20:32:08.000Z</updated>
-        <summary type="html"><![CDATA[Join My Newsletter for Regular AI Updates 👇🏼https://forwardfuture.comMy Links 🔗👉🏻 X: https://x.com/matthewberman👉🏻 Forward Future X: https://x.com/for...]]></summary>
-        <author>
-            <name>Matthew Berman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI’s New Data Center Pitch Starts With Letting Officials Talk]]></title>
-        <id>https://www.theneuron.ai/news/openai-data-center-reset-no-ndas-public-officials/</id>
-        <link href="https://www.theneuron.ai/news/openai-data-center-reset-no-ndas-public-officials/"/>
-        <updated>2026-11-05T20:11:08.528Z</updated>
-        <summary type="html"><![CDATA[OpenAI’s new data center plans put transparency front and center, including a pledge against mandatory NDAs for public officials. The test is how those commitments work in local agreements.]]></summary>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Kimi K3.1 weights OUT, open source computer use, SOTA image model, science model, Pika H3: AI NEWS]]></title>
-        <id>https://www.youtube.com/watch?v=-M62vWrZh54</id>
-        <link href="https://www.youtube.com/watch?v=-M62vWrZh54"/>
-        <updated>2026-11-05T16:51:09.000Z</updated>
-        <author>
-            <name>Matthew Berman</name>
         </author>
     </entry>
 </feed>
