@@ -2,10 +2,332 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fhrhrj073-crypto.github.io/rssfeed/index.html</id>
     <title>OpenClaw 學習資源</title>
-    <updated>2026-12-10T11:39:35.075Z</updated>
+    <updated>2026-12-11T12:24:25.117Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://fhrhrj073-crypto.github.io/rssfeed/index.html"/>
     <link rel="self" href="https://fhrhrj073-crypto.github.io/rssfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Let Your AI Interview You First]]></title>
+        <id>https://www.youtube.com/shorts/pFhlKbGgIYQ</id>
+        <link href="https://www.youtube.com/shorts/pFhlKbGgIYQ"/>
+        <updated>2026-12-11T12:00:33.000Z</updated>
+        <author>
+            <name>Tech With Tim</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases]]></title>
+        <id>https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/</id>
+        <link href="https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/"/>
+        <updated>2026-12-11T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Which local model to run depends on memory: Gemma 4 31B IT for quality, MoE models for speed, and PLaMo 3 Translate or Hy-MT2 under 8 GiB.
+The post I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Jimmy Hajime Takeda</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[😺 Google, Meta aim AI at disease]]></title>
+        <id>https://www.theneuron.ai/newsletter/google-meta-aim-ai-at-disease/</id>
+        <link href="https://www.theneuron.ai/newsletter/google-meta-aim-ai-at-disease/"/>
+        <updated>2026-12-11T09:30:17.186Z</updated>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[點解我嘅課程唔教㩒掣抄 Prompt？｜文恩澄｜廣東話]]></title>
+        <id>https://www.youtube.com/shorts/t-r718WdL5Y</id>
+        <link href="https://www.youtube.com/shorts/t-r718WdL5Y"/>
+        <updated>2026-12-11T09:20:19.000Z</updated>
+        <author>
+            <name>文恩澄 Rannes Man</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「不會再有第二個馬斯克上門！」全美卡關 2000 億美元，只有 SpaceX 6 GW 超算過關真正原因]]></title>
+        <id>https://www.youtube.com/shorts/ULF8e8ItchY</id>
+        <link href="https://www.youtube.com/shorts/ULF8e8ItchY"/>
+        <updated>2026-12-11T08:17:00.000Z</updated>
+        <author>
+            <name>電腦王阿達</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[五大主流 AI Agent 終極對決！Dots、Grok Bot、AGY、Muse、Claude Duet 全解析]]></title>
+        <id>https://www.youtube.com/watch?v=4abt7QvK5Ng</id>
+        <link href="https://www.youtube.com/watch?v=4abt7QvK5Ng"/>
+        <updated>2026-12-11T07:49:11.000Z</updated>
+        <author>
+            <name>電腦王阿達</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[5 Cool Things People Are Building with Nano Banana 3]]></title>
+        <id>https://medium.com/p/de7249cb404b</id>
+        <link href="https://generativeai.pub/5-cool-things-people-are-building-with-nano-banana-3-de7249cb404b?source=rss----440100e76000---4"/>
+        <updated>2026-12-11T07:01:20.000Z</updated>
+        <summary type="html"><![CDATA[Did you know that 2D images can now be turned into 3D with Nano Banana 3?
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Jim Clyde Monge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Midjourney V9 Shows You an Image Before You Finish Typing]]></title>
+        <id>https://www.theneuron.ai/news/midjourney-v9-live-image-previews/</id>
+        <link href="https://www.theneuron.ai/news/midjourney-v9-live-image-previews/"/>
+        <updated>2026-12-11T06:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Midjourney V9 lets creators see their ideas taking shape while they write a prompt. But making changes to a finished image still involves switching to V8.2.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Everything That Happened in AI Today (Friday, December 11, 2026)]]></title>
+        <id>https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/</id>
+        <link href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/"/>
+        <updated>2026-12-11T06:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Midjourney introduces V9 with live image previews and 4K upscaling; Google expands Gemini plugins and AI-content detection; Xiaomi unveils AI glasses; and a study finds that radiologists and AI perform better together.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Setting Up My Agentic Software Factory with Hermes and Qwen on Modal]]></title>
+        <id>https://medium.com/p/efb6035025d4</id>
+        <link href="https://generativeai.pub/setting-up-my-agentic-software-factory-with-hermes-and-qwen-on-modal-efb6035025d4?source=rss----440100e76000---4"/>
+        <updated>2026-12-11T05:55:56.000Z</updated>
+        <author>
+            <name>Edgar Bermudez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mythos 5 Is Restricted. An Open Model Matched It at $42 a Solve]]></title>
+        <id>https://medium.com/p/ce39f638660c</id>
+        <link href="https://generativeai.pub/mythos-5-is-restricted-an-open-model-matched-it-at-42-a-solve-ce39f638660c?source=rss----440100e76000---4"/>
+        <updated>2026-12-11T05:51:37.000Z</updated>
+        <summary type="html"><![CDATA[I ran the stats on the UK’s test of Kimi K3.1 Pro and worked out a rough date for when the next level goes open. I also read what a new US…
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>MohamedAbdelmenem</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The AI Started Forwarding Emails Nobody Asked For]]></title>
+        <id>https://medium.com/p/08232f6ae213</id>
+        <link href="https://generativeai.pub/the-ai-started-forwarding-emails-nobody-asked-for-08232f6ae213?source=rss----440100e76000---4"/>
+        <updated>2026-12-11T05:49:08.000Z</updated>
+        <summary type="html"><![CDATA[Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Delini</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TIME 2026 年度人物 Dario Amodei！10 年前履歷差點被百度丟垃圾桶，為何死磕中國與開源？｜電腦王阿達]]></title>
+        <id>https://www.youtube.com/shorts/zuZz-08DW-Y</id>
+        <link href="https://www.youtube.com/shorts/zuZz-08DW-Y"/>
+        <updated>2026-12-11T04:01:45.000Z</updated>
+        <author>
+            <name>電腦王阿達</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[教過 AI 的做法存成 Skill，開新對話它卻沒用上？我實測給你看]]></title>
+        <id>https://www.youtube.com/shorts/occR36Z_HTg</id>
+        <link href="https://www.youtube.com/shorts/occR36Z_HTg"/>
+        <updated>2026-12-11T04:00:18.000Z</updated>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026年12月11日｜24小時世界AI新聞台-重溫｜Nano Banana 3、Canva Cora 與 Gemini 工作助手]]></title>
+        <id>https://www.youtube.com/watch?v=6vEN1S5NWMc</id>
+        <link href="https://www.youtube.com/watch?v=6vEN1S5NWMc"/>
+        <updated>2026-12-11T00:00:28.000Z</updated>
+        <author>
+            <name>文恩澄 Rannes Man</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[These AI vision models run on your phone]]></title>
+        <id>https://www.youtube.com/shorts/TGgGQ3T8jiI</id>
+        <link href="https://www.youtube.com/shorts/TGgGQ3T8jiI"/>
+        <updated>2026-12-10T21:40:19.000Z</updated>
+        <author>
+            <name>Matthew Berman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Everybody is a sh*t designer: why design is being overlooked]]></title>
+        <id>https://medium.com/p/f3cdee2e279b</id>
+        <link href="https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4"/>
+        <updated>2026-12-10T20:37:14.000Z</updated>
+        <author>
+            <name>Rob Gill</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I’ve seen this movie before: what past technology waves tell us about AI]]></title>
+        <id>https://medium.com/p/044d9e1d90e8</id>
+        <link href="https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8?source=rss----138adf9c44c---4"/>
+        <updated>2026-12-10T20:36:39.000Z</updated>
+        <author>
+            <name>Serra Kiziltan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Design, meet the lawyers]]></title>
+        <id>https://medium.com/p/e4884ae1619b</id>
+        <link href="https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b?source=rss----138adf9c44c---4"/>
+        <updated>2026-12-10T20:35:42.000Z</updated>
+        <author>
+            <name>Patrizia Bertini</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Form follows prompt]]></title>
+        <id>https://medium.com/p/3e8ddeb42f2e</id>
+        <link href="https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e?source=rss----138adf9c44c---4"/>
+        <updated>2026-12-10T20:35:13.000Z</updated>
+        <author>
+            <name>Raoul Flaminzeanu</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Pulse: new gig offers devs $150-$250/hour to train AI models]]></title>
+        <id>6b1a7db77cbe4e00011455ca</id>
+        <link href="https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/"/>
+        <updated>2026-12-10T17:39:13.000Z</updated>
+        <summary type="html"><![CDATA[AI-pilled devs with prominent open source contributions are being bombarded with offers by companies like Mercor, G2i, Turing, and micro1, to review AI code output for $150-250/hour, full remote.]]></summary>
+        <author>
+            <name>Ivan Klaric</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Open-Weight AI Outlook for 2027]]></title>
+        <id>https://www.theneuron.ai/explainer-articles/the-open-weight-ai-outlook-for-2027/</id>
+        <link href="https://www.theneuron.ai/explainer-articles/the-open-weight-ai-outlook-for-2027/"/>
+        <updated>2026-12-10T17:16:57.018Z</updated>
+        <summary type="html"><![CDATA[The Neuron’s 2027 outlook examines when open-weight AI makes business sense, from keeping sensitive records on local hardware to the costs and policy questions that shape deployment.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[187 VC Funds With Fresh 2026 Capital and the Check Size Each One Writes]]></title>
+        <id>https://www.thevccorner.com/p/vc-funds-new-capital-2026-check-sizes</id>
+        <link href="https://www.thevccorner.com/p/vc-funds-new-capital-2026-check-sizes"/>
+        <updated>2026-12-10T17:14:30.000Z</updated>
+        <summary type="html"><![CDATA[The warmest investors to pitch are the ones who just closed a fund. Here are 187 of them, with stage, check size and a source link for every row.]]></summary>
+        <author>
+            <name>Ruben Dominguez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Black Forest Labs Buys mimic Robotics to Bring FLUX to the Factory Floor]]></title>
+        <id>https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/</id>
+        <link href="https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/"/>
+        <updated>2026-12-10T16:19:43.604Z</updated>
+        <summary type="html"><![CDATA[Black Forest Labs made its name with FLUX image models. Now it’s buying the Zurich startup that helped put FLUX to work on Audi manufacturing tasks. Runway is making a similar bet that video models can teach robots how to move.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What the TRACE Act and SAFE AI Act Mean for Open-Weight Models]]></title>
+        <id>https://www.theneuron.ai/news/trace-act-safe-ai-act-open-weight-models/</id>
+        <link href="https://www.theneuron.ai/news/trace-act-safe-ai-act-open-weight-models/"/>
+        <updated>2026-12-10T16:16:56.848Z</updated>
+        <summary type="html"><![CDATA[The TRACE Act would require registration for some AI model downloads. The SAFE AI Act draft could make frontier labs less willing to release model weights. Here’s what both proposals mean for who gets to run powerful AI and who gets to check the labs’ work.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Adobe Brings Photoshop Tools to Copilot Cowork and Expands Photo Editing in Claude]]></title>
+        <id>https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/</id>
+        <link href="https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/"/>
+        <updated>2026-12-10T16:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Adobe’s Microsoft Copilot connector can use a OneDrive brief to prep campaign assets or an Outlook thread to guide PDF review. In Claude, Adobe’s expanded image editor lets you fine-tune a photo beside the chat.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More]]></title>
+        <id>https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/</id>
+        <link href="https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/"/>
+        <updated>2026-12-10T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Using Sentinel-2, four Landsat satellites, and MNDWI, a 36-year count finds about 150 hectares built on water, more than half of it the Coastal Road.
+The post I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Nalin Khare</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Agent 指南 1,100 萬次瀏覽、11 萬人收藏，我幫你讀完了｜一步一步把 AI 用到強得嚇人]]></title>
+        <id>https://www.youtube.com/watch?v=_SsshEqoWOY</id>
+        <link href="https://www.youtube.com/watch?v=_SsshEqoWOY"/>
+        <updated>2026-12-10T13:16:32.000Z</updated>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Custom Hermes Plugin: From Idea to Pip Install in One Evening]]></title>
+        <id>https://medium.com/p/308a919600f6</id>
+        <link href="https://generativeai.pub/building-a-custom-hermes-plugin-from-idea-to-pip-install-in-one-evening-308a919600f6?source=rss----440100e76000---4"/>
+        <updated>2026-12-10T12:28:28.000Z</updated>
+        <summary type="html"><![CDATA[Every part is documented. The journey between them isn’t.
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Breath of Code</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[7 Concepts to Understand When Building AI Agents]]></title>
+        <id>https://medium.com/p/c05af7e58077</id>
+        <link href="https://generativeai.pub/7-concepts-to-understand-when-building-ai-agents-c05af7e58077?source=rss----440100e76000---4"/>
+        <updated>2026-12-10T12:23:52.000Z</updated>
+        <summary type="html"><![CDATA[Learn how an AI agent uses tools and tracks its work.
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Cornellius Yudha Wijaya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI Wants to Cap Superintelligence With One Number. It Doesn’t Know What Happens at the Next One]]></title>
+        <id>https://medium.com/p/ad51cb9f547c</id>
+        <link href="https://generativeai.pub/openai-wants-to-cap-superintelligence-with-one-number-it-doesnt-know-what-happens-at-the-next-one-ad51cb9f547c?source=rss----440100e76000---4"/>
+        <updated>2026-12-10T12:20:33.000Z</updated>
+        <summary type="html"><![CDATA[OpenAI’s chief scientist published the score behind every model since GPT-3.5 and proposed it as an industry limit. Eight days later…
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Aya Mahmoud</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Stop Agents From Guessing]]></title>
+        <id>https://www.youtube.com/shorts/ari5EAE1gMM</id>
+        <link href="https://www.youtube.com/shorts/ari5EAE1gMM"/>
+        <updated>2026-12-10T12:00:03.000Z</updated>
+        <author>
+            <name>Tech With Tim</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them]]></title>
+        <id>https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/</id>
+        <link href="https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/"/>
+        <updated>2026-12-10T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Running qikly on gemini-3.5-flash-lite exposed an 18-of-20 repeat loop, a hung call, and leaked YAML criteria, each caught by a check in code.
+The post AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Gal Arav</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[😺 OpenAI added a 24-hour ChatGPT timeout]]></title>
         <id>https://www.theneuron.ai/newsletter/openai-added-a-24-hour-chatgpt-timeout/</id>
@@ -6959,335 +7281,6 @@ Continue reading on Generative AI »]]></summary>
         <summary type="html"><![CDATA[United restricted unauthorized AI agents from booking flights; Databricks introduced an always-on business assistant; Google unveiled AlphaGenome 2; and a Federal Reserve official warned about AI investment risks.]]></summary>
         <author>
             <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2026年11月12日｜24小時世界AI新聞台-重溫｜Claude新模型、Gemini Carbon、Seedream修圖]]></title>
-        <id>https://www.youtube.com/watch?v=cowfainKM_o</id>
-        <link href="https://www.youtube.com/watch?v=cowfainKM_o"/>
-        <updated>2026-11-12T00:00:14.000Z</updated>
-        <author>
-            <name>文恩澄 Rannes Man</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AMA with me and the team!]]></title>
-        <id>https://www.youtube.com/watch?v=LFzBzzHZESE</id>
-        <link href="https://www.youtube.com/watch?v=LFzBzzHZESE"/>
-        <updated>2026-11-11T22:52:54.000Z</updated>
-        <author>
-            <name>Matthew Berman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Hermes Mobile App is AWESOME]]></title>
-        <id>https://www.youtube.com/watch?v=f_NfbjaSJ-k</id>
-        <link href="https://www.youtube.com/watch?v=f_NfbjaSJ-k"/>
-        <updated>2026-11-11T22:28:46.000Z</updated>
-        <author>
-            <name>Alex Finn</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why are we cloning Photoshop?]]></title>
-        <id>https://medium.com/p/52e6e165eef7</id>
-        <link href="https://uxdesign.cc/why-are-we-cloning-photoshop-52e6e165eef7?source=rss----138adf9c44c---4"/>
-        <updated>2026-11-11T22:20:42.000Z</updated>
-        <author>
-            <name>Heenesh Patel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Every click has a price now. Who designs how that “feels”?]]></title>
-        <id>https://medium.com/p/e3f00b6cabb8</id>
-        <link href="https://uxdesign.cc/every-click-has-a-price-now-who-designs-how-that-feels-e3f00b6cabb8?source=rss----138adf9c44c---4"/>
-        <updated>2026-11-11T22:15:19.000Z</updated>
-        <author>
-            <name>Arin Bhowmick</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The bathroom flaws that infuriate every designer]]></title>
-        <id>https://medium.com/p/a26d50145d47</id>
-        <link href="https://uxdesign.cc/the-bathroom-flaws-that-infuriate-every-designer-a26d50145d47?source=rss----138adf9c44c---4"/>
-        <updated>2026-11-11T22:10:34.000Z</updated>
-        <author>
-            <name>Sophie Shrimpton</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[In-system design: from code to Figma and back. Prototyping in your real design system]]></title>
-        <id>https://medium.com/p/7372b128de9a</id>
-        <link href="https://uxdesign.cc/in-system-design-from-code-to-figma-and-back-prototyping-in-your-real-design-system-7372b128de9a?source=rss----138adf9c44c---4"/>
-        <updated>2026-11-11T22:08:32.000Z</updated>
-        <author>
-            <name>Christine Vallaure</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[😸 WATCH: AI Changed More in 4 Years Than You Remember]]></title>
-        <id>https://www.theneuron.ai/newsletter/watch-ai-changed-more-in-4-years-than-you-remember/</id>
-        <link href="https://www.theneuron.ai/newsletter/watch-ai-changed-more-in-4-years-than-you-remember/"/>
-        <updated>2026-11-11T20:05:30.961Z</updated>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[United Is Blocking AI Agents. The Fight Is Over Who Owns You(r Data).]]></title>
-        <id>https://www.theneuron.ai/news/united-wants-you-to-book-the-flight-your-ai-agent-isnt-invited/</id>
-        <link href="https://www.theneuron.ai/news/united-wants-you-to-book-the-flight-your-ai-agent-isnt-invited/"/>
-        <updated>2026-11-11T19:44:53.203Z</updated>
-        <summary type="html"><![CDATA[United’s restrictions on personal AI agents expose a growing business conflict. If your assistant knows your preferences and chooses where to buy, companies could lose their place at the center of the customer relationship.]]></summary>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google’s AlphaGenome 2 Wants to Find Where Disease Begins]]></title>
-        <id>https://www.theneuron.ai/news/googles-alphagenome-2-wants-to-find-where-disease-begins/</id>
-        <link href="https://www.theneuron.ai/news/googles-alphagenome-2-wants-to-find-where-disease-begins/"/>
-        <updated>2026-11-11T19:12:18.704Z</updated>
-        <summary type="html"><![CDATA[A disease-linked DNA change is only a clue. DeepMind’s AlphaGenome 2 aims to identify the cells where it matters, helping researchers decide what to investigate next.]]></summary>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[222 Startup Pitch Decks Behind $117 Billion in Funding]]></title>
-        <id>https://www.thevccorner.com/p/startup-pitch-deck-examples-database</id>
-        <link href="https://www.thevccorner.com/p/startup-pitch-deck-examples-database"/>
-        <updated>2026-11-11T17:29:04.000Z</updated>
-        <summary type="html"><![CDATA[Airbnb, Uber, Coinbase and 219 more, sorted by stage, business model and money raised.]]></summary>
-        <author>
-            <name>Ruben Dominguez</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[“Are You Sure?” Flipped Qwen2.5-1.5B’s Right Answer 2 Times in 3]]></title>
-        <id>https://towardsdatascience.com/are-you-sure-flipped-qwen25-15bs-right-answer-2-times-in-3/</id>
-        <link href="https://towardsdatascience.com/are-you-sure-flipped-qwen25-15bs-right-answer-2-times-in-3/"/>
-        <updated>2026-11-11T16:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Three small open models, 150 MMLU questions each, five pushback styles: “That’s wrong” did more damage, and naming a wrong option was close to fatal.
-The post “Are You Sure?” Flipped Qwen2.5-1.5B’s Right Answer 2 Times in 3 appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Utkarsh Mangal</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wyoming LLC - How to Start an LLC in Wyoming in 10 Minutes (2026)]]></title>
-        <id>https://www.youtube.com/watch?v=7FZCNCYL2Bk</id>
-        <link href="https://www.youtube.com/watch?v=7FZCNCYL2Bk"/>
-        <updated>2026-11-11T15:00:00.000Z</updated>
-        <author>
-            <name>Metics Media</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Assistant vs. Copilot vs. Agent, and When to Use Each]]></title>
-        <id>https://towardsdatascience.com/ai-assistant-vs-copilot-vs-agent-and-when-to-use-each/</id>
-        <link href="https://towardsdatascience.com/ai-assistant-vs-copilot-vs-agent-and-when-to-use-each/"/>
-        <updated>2026-11-11T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A palace-hotel wedding week shows where assistants, copilots, agents, and orchestration fit, and why Gartner expects 40%+ of agentic AI projects to be cancelled.
-The post AI Assistant vs. Copilot vs. Agent, and When to Use Each appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Gursimar Singh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Tested the Cheapest Coding Model on 7 Real Builds]]></title>
-        <id>https://www.youtube.com/watch?v=dypZz-6RV7c</id>
-        <link href="https://www.youtube.com/watch?v=dypZz-6RV7c"/>
-        <updated>2026-11-11T14:21:42.000Z</updated>
-        <author>
-            <name>Tech With Tim</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Use Apple's fm CLI to Run On-Device LLMs From Python]]></title>
-        <id>https://towardsdatascience.com/how-to-use-apples-fm-cli-to-run-on-device-llms-from-python/</id>
-        <link href="https://towardsdatascience.com/how-to-use-apples-fm-cli-to-run-on-device-llms-from-python/"/>
-        <updated>2026-11-11T13:30:00.000Z</updated>
-        <summary type="html"><![CDATA[A Sate Padang vision test and a Malaysia capital question show why the free, private model needs grounding and validation before it leaves prototyping.
-The post How to Use Apple's fm CLI to Run On-Device LLMs From Python appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Irfan Alghani Khalid</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude Code + Obsidian: My family’s AI brain | Scott Farrar]]></title>
-        <id>https://www.lennysnewsletter.com/p/claude-code-obsidian-my-familys-ai</id>
-        <link href="https://www.lennysnewsletter.com/p/claude-code-obsidian-my-familys-ai"/>
-        <updated>2026-11-11T13:04:09.000Z</updated>
-        <summary type="html"><![CDATA[Watch now (34 mins) | 🎙️ Scott Farrar walks through the Claude Code and Obsidian system he built to track appliances, chase insurance quotes, and keep household projects moving]]></summary>
-        <author>
-            <name>Claire Vo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[只靠三行提示詞，Fable 5.2 就做出可玩的《戰爭機器》遊戲克隆版！但成本驚人]]></title>
-        <id>https://www.youtube.com/shorts/i0NDuwNSogY</id>
-        <link href="https://www.youtube.com/shorts/i0NDuwNSogY"/>
-        <updated>2026-11-11T12:22:14.000Z</updated>
-        <summary type="html"><![CDATA[文字版：https://www.kocpc.com.tw/archives/702977Anthropic 昨日推出 Claude Fable 5.2 之後，相信不少人都已經用過這個新模型，而還沒體驗過的人也沒關係，網路上陸續出現一些超強案例，像是國外知名 YouTube 頻道 Matthew Berman，就用...]]></summary>
-        <author>
-            <name>電腦王阿達</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude 的公司半年虧 807 億美元？拆開看，大部分沒花出去]]></title>
-        <id>https://www.youtube.com/shorts/2gYq9WY85NU</id>
-        <link href="https://www.youtube.com/shorts/2gYq9WY85NU"/>
-        <updated>2026-11-11T12:00:47.000Z</updated>
-        <summary type="html"><![CDATA[Claude 的公司半年虧 807 億美元？拆開看，大部分沒花出去想試做第一支不用出鏡的動畫解說影片？在這裡留言「YT」，免費領取《知識上癮》製作指南與工具，我會回覆你領取方式。YT／yt 都可以。新聞說 Anthropic 半年虧了 807 億美元。其中 723.88 億來自可轉換債這類借據的重新估價：公司越值...]]></summary>
-        <author>
-            <name>追日Gucci-AI效率革命聯盟</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Jev of All Trades: Build and Train a Jev-style Decision Model From Scratch]]></title>
-        <id>https://towardsdatascience.com/a-jev-of-all-trades-build-and-train-a-jev-style-decision-model-from-scratch/</id>
-        <link href="https://towardsdatascience.com/a-jev-of-all-trades-build-and-train-a-jev-style-decision-model-from-scratch/"/>
-        <updated>2026-11-11T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Trained on six PathMNIST tissues with a small KEEP adapter, it handled added labels without retraining, though a linear classifier hit 88% on familiar ones.
-The post A Jev of All Trades: Build and Train a Jev-style Decision Model From Scratch appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Lambert Leong</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic CEO Predicts Cancer Will Be Cured in Less than 10 Years]]></title>
-        <id>https://medium.com/p/c8d04e9ee28a</id>
-        <link href="https://generativeai.pub/anthropic-ceo-predicts-cancer-will-be-cured-in-less-than-10-years-c8d04e9ee28a?source=rss----440100e76000---4"/>
-        <updated>2026-11-11T11:13:22.000Z</updated>
-        <summary type="html"><![CDATA[I want to believe him, even if the doctors who know this best say it’s impossible.
-Continue reading on Generative AI »]]></summary>
-        <author>
-            <name>Jim Clyde Monge</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gemini Carbon, NVIDIA CEO AFFAIR, Fable 5.2, Meta Muse Ember, GPT Image 2.6, Minimax H3: AI NEWS]]></title>
-        <id>https://www.youtube.com/watch?v=FCmLuTENOp0</id>
-        <link href="https://www.youtube.com/watch?v=FCmLuTENOp0"/>
-        <updated>2026-11-11T11:00:25.000Z</updated>
-        <author>
-            <name>Matthew Berman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI 越用越笨？記錯一條筆記，比沒記憶還糟：一段話幫你的 Claude Code 健檢整份記憶｜Anthropic 的記憶研究]]></title>
-        <id>https://www.youtube.com/watch?v=fUAiOki27JU</id>
-        <link href="https://www.youtube.com/watch?v=fUAiOki27JU"/>
-        <updated>2026-11-11T10:25:23.000Z</updated>
-        <author>
-            <name>追日Gucci-AI效率革命聯盟</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[😸 3 AI labs shipped for you]]></title>
-        <id>https://www.theneuron.ai/newsletter/3-ai-labs-shipped-for-you/</id>
-        <link href="https://www.theneuron.ai/newsletter/3-ai-labs-shipped-for-you/"/>
-        <updated>2026-11-11T09:30:07.888Z</updated>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Excel 拖進去，老闆要的簡報就做好了！圖表還能改 #shorts]]></title>
-        <id>https://www.youtube.com/shorts/zPxIZ4j4oAE</id>
-        <link href="https://www.youtube.com/shorts/zPxIZ4j4oAE"/>
-        <updated>2026-11-11T09:17:26.000Z</updated>
-        <summary type="html"><![CDATA[把銷售明細交給 AI，做出一個簡報工具。Excel 拖進去 → 6 頁 PowerPoint 簡報：直條圖、折線圖、圓餅圖、結論。圖表點兩下就能改數字。3 個圖表，錯誤 0。一步一步的完整教學看長片 👉 https://youtu.be/Z25dTaXH0m4（示範資料全部是虛構的）━━━━━━━━━━━━━━...]]></summary>
-        <author>
-            <name>ZEDOTECH</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[老闆要的銷售簡報，AI 3 分鐘做好：Excel 拖進去自動產出 PPT 圖表]]></title>
-        <id>https://www.youtube.com/watch?v=Z25dTaXH0m4</id>
-        <link href="https://www.youtube.com/watch?v=Z25dTaXH0m4"/>
-        <updated>2026-11-11T09:16:59.000Z</updated>
-        <author>
-            <name>ZEDOTECH</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude 的額度還會再改？它的公司在上市文件裡自己寫了]]></title>
-        <id>https://www.youtube.com/shorts/ZY4Dwavgok0</id>
-        <link href="https://www.youtube.com/shorts/ZY4Dwavgok0"/>
-        <updated>2026-11-11T08:00:34.000Z</updated>
-        <summary type="html"><![CDATA[Claude 的額度還會再改？它的公司在上市文件裡自己寫了想試做第一支不用出鏡的動畫解說影片？在這裡留言「YT」，免費領取《知識上癮》製作指南與工具，我會回覆你領取方式。YT／yt 都可以。做 Claude 的 Anthropic 申請上市，招股書的風險段寫明：使用額度、速率限制、模型與產品能力，改過，未來也可能...]]></summary>
-        <author>
-            <name>追日Gucci-AI效率革命聯盟</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[North Carolina LLC - How to Start an LLC in North Carolina in 10 Minutes (2026)]]></title>
-        <id>https://www.youtube.com/watch?v=RiqXJyb4PDo</id>
-        <link href="https://www.youtube.com/watch?v=RiqXJyb4PDo"/>
-        <updated>2026-11-11T07:49:21.000Z</updated>
-        <author>
-            <name>Metics Media</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What software provides when AI bypasses the interface]]></title>
-        <id>https://www.youtube.com/shorts/ZBJV-hA-tLM</id>
-        <link href="https://www.youtube.com/shorts/ZBJV-hA-tLM"/>
-        <updated>2026-11-11T07:33:33.000Z</updated>
-        <summary type="html"><![CDATA[Join My Newsletter for Regular AI Updates 👇🏼https://forwardfuture.comMy Links 🔗👉🏻 X: https://x.com/matthewberman👉🏻 Forward Future X: https://x.com/for...]]></summary>
-        <author>
-            <name>Matthew Berman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Can AI Use Math to Catch Security Bugs? Google Put It to the Test]]></title>
-        <id>https://www.theneuron.ai/news/google-ai-math-signal-security-verification/</id>
-        <link href="https://www.theneuron.ai/news/google-ai-math-signal-security-verification/"/>
-        <updated>2026-11-11T07:11:07.664Z</updated>
-        <summary type="html"><![CDATA[Google DeepMind used AI to generate 6.5 million lines of mathematical proofs to check Signal's encryption code in just four weeks. Researchers even restored two previously fixed security bugs to test whether the system could catch them. Could this approach help developers prevent future vulnerabilities?]]></summary>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Everything That Happened in AI Today (Wednesday, November 11, 2026)]]></title>
-        <id>https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-11-2026/</id>
-        <link href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-11-2026/"/>
-        <updated>2026-11-11T06:08:58.475Z</updated>
-        <summary type="html"><![CDATA[Anthropic launched its IPO roadshow; OpenAI reportedly reached $10 billion in quarterly revenue amid heavy losses; Google unveiled an AI encryption breakthrough; Railway disclosed $740,000 in fraudulent AI charges; and New York began AI testing.]]></summary>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google, Anthropic, and OpenAI Are Turning AI Assistants Into Workspaces]]></title>
-        <id>https://www.theneuron.ai/news/google-anthropic-openai-ai-assistants-workspaces/</id>
-        <link href="https://www.theneuron.ai/news/google-anthropic-openai-ai-assistants-workspaces/"/>
-        <updated>2026-11-11T04:24:18.602Z</updated>
-        <summary type="html"><![CDATA[New tools from Google, Anthropic, and OpenAI bring more tasks inside AI products. Their value depends on what users can finish, check, share, and reuse.]]></summary>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2026年11月11日｜24小時世界AI新聞台-重溫｜newmo自駕的士、Google新TPU、千問遠端協作]]></title>
-        <id>https://www.youtube.com/watch?v=N7ywcnNLZf4</id>
-        <link href="https://www.youtube.com/watch?v=N7ywcnNLZf4"/>
-        <updated>2026-11-11T00:00:06.000Z</updated>
-        <author>
-            <name>文恩澄 Rannes Man</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI made Box features obsolete before launch]]></title>
-        <id>https://www.youtube.com/shorts/L2acYRMzig8</id>
-        <link href="https://www.youtube.com/shorts/L2acYRMzig8"/>
-        <updated>2026-11-10T23:57:13.000Z</updated>
-        <summary type="html"><![CDATA[Join My Newsletter for Regular AI Updates 👇🏼https://forwardfuture.comMy Links 🔗👉🏻 X: https://x.com/matthewberman👉🏻 Forward Future X: https://x.com/for...]]></summary>
-        <author>
-            <name>Matthew Berman</name>
         </author>
     </entry>
 </feed>
