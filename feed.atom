@@ -2,10 +2,515 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fhrhrj073-crypto.github.io/rssfeed/index.html</id>
     <title>OpenClaw 學習資源</title>
-    <updated>2026-12-14T11:07:30.329Z</updated>
+    <updated>2026-12-15T17:08:28.002Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://fhrhrj073-crypto.github.io/rssfeed/index.html"/>
     <link rel="self" href="https://fhrhrj073-crypto.github.io/rssfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[How AI Helped Cut Nearly an Hour Off the NYC Subway Challenge Record]]></title>
+        <id>https://www.theneuron.ai/news/ai-nyc-subway-challenge-record/</id>
+        <link href="https://www.theneuron.ai/news/ai-nyc-subway-challenge-record/"/>
+        <updated>2026-12-15T14:35:57.994Z</updated>
+        <summary type="html"><![CDATA[Sina Mohammadi thought his app had made a mistake when it sent him past stations he needed to visit. Around 11 p.m., an N train in Queens proved it had a plan.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Tried Coding With Local AI (7 Models vs Claude Opus)]]></title>
+        <id>https://www.youtube.com/watch?v=x6uXE7spcwY</id>
+        <link href="https://www.youtube.com/watch?v=x6uXE7spcwY"/>
+        <updated>2026-12-15T14:00:38.000Z</updated>
+        <author>
+            <name>Tech With Tim</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Fix Power BI Matrix Totals That Don't Match the Column Sums]]></title>
+        <id>https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/</id>
+        <link href="https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/"/>
+        <updated>2026-12-15T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A limited many-to-many relationship leaves the total unfiltered; this walkthrough fixes it with Visual Totals or a SUMMARIZECOLUMNS and SUMX measure.
+The post How to Fix Power BI Matrix Totals That Don't Match the Column Sums appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Salvatore Cagliari</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[改名 TAD、限速剩 +10%，特斯拉 FSD 正式通過歐盟 27 國審查！中韓日走到哪？台灣車主最快何時能開？]]></title>
+        <id>https://www.youtube.com/watch?v=2M2Zd67o7_Q</id>
+        <link href="https://www.youtube.com/watch?v=2M2Zd67o7_Q"/>
+        <updated>2026-12-15T13:52:46.000Z</updated>
+        <author>
+            <name>電腦王阿達</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google is cooking: Inside DeepMind’s non-stop push to win the frontier]]></title>
+        <id>https://www.lennysnewsletter.com/p/google-is-cooking</id>
+        <link href="https://www.lennysnewsletter.com/p/google-is-cooking"/>
+        <updated>2026-12-15T13:31:52.000Z</updated>
+        <summary type="html"><![CDATA[Listen now | How Google went from “cooked” to releasing the model of the year with Neon]]></summary>
+        <author>
+            <name>Lenny Rachitsky</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My AI Agent Logs In Without Seeing My Password]]></title>
+        <id>https://www.youtube.com/shorts/eEQnLSIXrSo</id>
+        <link href="https://www.youtube.com/shorts/eEQnLSIXrSo"/>
+        <updated>2026-12-15T13:25:57.000Z</updated>
+        <summary type="html"><![CDATA[My community platform has no API, so my dot logs in and checks it for me. It can't see my password.Thanks to @1PasswordVideos  for sponsoring this one. Learn...]]></summary>
+        <author>
+            <name>Tech With Tim</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[🔴 AI新聞直播｜24小時 世界AI新聞台：過去24小時重點消息，每小時更新輪播｜廣東話]]></title>
+        <id>https://www.youtube.com/watch?v=BbfcKEA3oyw</id>
+        <link href="https://www.youtube.com/watch?v=BbfcKEA3oyw"/>
+        <updated>2026-12-15T12:59:55.000Z</updated>
+        <author>
+            <name>文恩澄 Rannes Man</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI 沒吹牛！GPT-6.3 Astra 實測真的 3 倍用量，月付 NT$6,600 換 35 萬台幣算力｜電腦王阿達]]></title>
+        <id>https://www.youtube.com/shorts/kij6SB6VDhU</id>
+        <link href="https://www.youtube.com/shorts/kij6SB6VDhU"/>
+        <updated>2026-12-15T12:30:06.000Z</updated>
+        <summary type="html"><![CDATA[一個月花 NT$6,600（200 美元），竟然能換到等值將近 NT$35 萬（10,474 美元）的 AI 算力？權威晶片與算力研究機構 SemiAnalysis 實測完直接幫 OpenAI 背書：GPT-6.3 Astra 的「3 倍用量」是真的，而且比前代剛好是 2.96 倍！但我們把 SemiAnalys...]]></summary>
+        <author>
+            <name>電腦王阿達</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Never Give Your AI Full Database Access]]></title>
+        <id>https://www.youtube.com/shorts/Hop-amGKsmU</id>
+        <link href="https://www.youtube.com/shorts/Hop-amGKsmU"/>
+        <updated>2026-12-15T12:28:31.000Z</updated>
+        <summary type="html"><![CDATA[How do you connect an AI agent to your database without risking it wrecking production? Build your own MCP server to gate what it can do. When Claude needs a...]]></summary>
+        <author>
+            <name>Tech With Tim</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nano Banana 3 免費版拆圖層，其實是整張重畫｜疊回去 28% 對不上]]></title>
+        <id>https://www.youtube.com/shorts/JCadPB2pwe4</id>
+        <link href="https://www.youtube.com/shorts/JCadPB2pwe4"/>
+        <updated>2026-12-15T12:00:51.000Z</updated>
+        <summary type="html"><![CDATA[大家都說 Nano Banana 3 會拆圖層了。我用免費版的 Gemini 實測，在對話框下指令，它真的交出一張一張透明的圖層，可是龍蝦被放大好幾倍，還移到畫面中間。指令寫得再嚴格，疊回去還是有 28% 的畫面對不上，因為它是照著原圖重新畫了一次。專門的拆圖層功能在 Google 的 Flow 裡要付費方案。我...]]></summary>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ChatGPT Can Now Control Your Mac by Voice]]></title>
+        <id>https://www.youtube.com/shorts/-LI-gh0D6vI</id>
+        <link href="https://www.youtube.com/shorts/-LI-gh0D6vI"/>
+        <updated>2026-12-15T12:00:11.000Z</updated>
+        <summary type="html"><![CDATA[Join My Newsletter for Regular AI Updates 👇🏼https://forwardfuture.comMy Links 🔗👉🏻 X: https://x.com/matthewberman👉🏻 Forward Future X: https://x.com/for...]]></summary>
+        <author>
+            <name>Matthew Berman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part]]></title>
+        <id>https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/</id>
+        <link href="https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/"/>
+        <updated>2026-12-15T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[how agents, data apps, and automation bots are pulling data scientists toward solution-architect work.
+The post I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Yu Dong</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The ONLY Website Builders Worth Using in 2027]]></title>
+        <id>https://www.youtube.com/watch?v=AzDYdaIt7zo</id>
+        <link href="https://www.youtube.com/watch?v=AzDYdaIt7zo"/>
+        <updated>2026-12-15T11:00:05.000Z</updated>
+        <author>
+            <name>Metics Media</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[😺 OpenAI's new Skydive runs your Mac]]></title>
+        <id>https://www.theneuron.ai/newsletter/openai-s-new-skydive-runs-your-mac/</id>
+        <link href="https://www.theneuron.ai/newsletter/openai-s-new-skydive-runs-your-mac/"/>
+        <updated>2026-12-15T09:30:23.187Z</updated>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[5 Strange Ways GPT-6.3 Astra Kills Everyone’s Privacy]]></title>
+        <id>https://medium.com/p/8462417ee828</id>
+        <link href="https://generativeai.pub/5-strange-ways-gpt-6-3-astra-kills-everyones-privacy-8462417ee828?source=rss----440100e76000---4"/>
+        <updated>2026-12-15T08:56:42.000Z</updated>
+        <summary type="html"><![CDATA[Privacy in the AI era is officially dead.
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Jim Clyde Monge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Success Doesn’t Need Purity: What LLM Packaging Taught Me]]></title>
+        <id>https://medium.com/p/e57a82d44f54</id>
+        <link href="https://generativeai.pub/success-doesnt-need-purity-what-llm-packaging-taught-me-e57a82d44f54?source=rss----440100e76000---4"/>
+        <updated>2026-12-15T08:42:28.000Z</updated>
+        <author>
+            <name>Kiryl Dubarenka</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[98% of My Claude Code Tokens Went to Rereading. One Habit Fixes Most of It]]></title>
+        <id>https://medium.com/p/5c986d71e6e7</id>
+        <link href="https://generativeai.pub/98-of-my-claude-code-tokens-went-to-rereading-one-habit-fixes-most-of-it-5c986d71e6e7?source=rss----440100e76000---4"/>
+        <updated>2026-12-15T08:38:21.000Z</updated>
+        <summary type="html"><![CDATA[How to cut Claude Code token usage from 2.58 billion tokens in my own logs
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Koyote Wrakoon</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[大家都在用 Claude 做這些瘋狂的事！12 個讓我大開眼界的真實案例]]></title>
+        <id>https://www.youtube.com/watch?v=DFpTdrjV7yk</id>
+        <link href="https://www.youtube.com/watch?v=DFpTdrjV7yk"/>
+        <updated>2026-12-15T08:37:55.000Z</updated>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Climbing Sideways: How to Supervise AI Math Harnesses in the Age of Lean 4]]></title>
+        <id>https://medium.com/p/6bed143acd4d</id>
+        <link href="https://generativeai.pub/climbing-sideways-how-to-supervise-ai-math-harnesses-in-the-age-of-lean-4-6bed143acd4d?source=rss----440100e76000---4"/>
+        <updated>2026-12-15T08:20:33.000Z</updated>
+        <author>
+            <name>Edwin Jongsma</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DeepSeek Still Uses Nvidia Chips. What Does That Mean for China's AI Ambitions?]]></title>
+        <id>https://www.theneuron.ai/news/deepseek-ai-model-nvidia-huawei-chips/</id>
+        <link href="https://www.theneuron.ai/news/deepseek-ai-model-nvidia-huawei-chips/"/>
+        <updated>2026-12-15T08:02:47.741Z</updated>
+        <summary type="html"><![CDATA[DeepSeek's latest AI model improves autonomous computer use and coding performance at unchanged API prices. Its use of Nvidia and Huawei chips also offers clues about China's progress toward semiconductor independence.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ChatGPT、Claude、Gemini 骨子裡只做一件事：猜下一個字]]></title>
+        <id>https://www.youtube.com/shorts/j8bZfk2tsIw</id>
+        <link href="https://www.youtube.com/shorts/j8bZfk2tsIw"/>
+        <updated>2026-12-15T08:00:35.000Z</updated>
+        <summary type="html"><![CDATA[ChatGPT、Claude、Gemini 能寫報告、能回信，骨子裡只做一件事：猜下一個字。我打「今天中午想吃」，你會接牛肉麵，不會接螺絲起子，AI 做的是同一件事，只是它算的是每個字接在後面的機率。它靠一種很笨的練習學會：把一段文字的後半遮住，叫它猜，對完答案就把裡面的數字調一點點。為了猜對「水燒到一百度會」後...]]></summary>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI's Skydive Wants You to Talk to Your Computer Instead of Clicking]]></title>
+        <id>https://www.theneuron.ai/news/openai-skydive-real-time-computer-control/</id>
+        <link href="https://www.theneuron.ai/news/openai-skydive-real-time-computer-control/"/>
+        <updated>2026-12-15T07:36:41.054Z</updated>
+        <summary type="html"><![CDATA[OpenAI's Skydive can operate your Mac before you finish speaking, with action response speeds up to 26 times faster than previous ChatGPT computer use. Could conversational AI change how we interact with software?]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What xQc Gets Right About AI]]></title>
+        <id>https://www.youtube.com/watch?v=I_DQY3v5Hfo</id>
+        <link href="https://www.youtube.com/watch?v=I_DQY3v5Hfo"/>
+        <updated>2026-12-15T06:37:02.000Z</updated>
+        <author>
+            <name>Matthew Berman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[免碰滑鼠！OpenAI 推出 Skydive 語音操控 Mac 狂飆 26 倍速，官方 6 大實機示範＋額度真相 #OpenAI #Skydive #ChatGPT]]></title>
+        <id>https://www.youtube.com/shorts/jbbXKMYR7ns</id>
+        <link href="https://www.youtube.com/shorts/jbbXKMYR7ns"/>
+        <updated>2026-12-15T06:31:02.000Z</updated>
+        <summary type="html"><![CDATA[不用碰鍵盤，也不用動滑鼠，光用講話就能讓 AI 直接操控整台 Mac！OpenAI 正式在 macOS 版 ChatGPT 桌面 App 推出全新功能「Skydive」，底層換上 GPT-6.1 Terra 並改採即時桌面影像＋語音連續串流，告別過去慢吞吞的截圖循環。這支短片帶你一次看完 OpenAI 官方 6 ...]]></summary>
+        <author>
+            <name>電腦王阿達</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Here’s a Simple AI Hack for Building a $10K/Month Faceless Channel]]></title>
+        <id>https://medium.com/p/a4d93d592dfb</id>
+        <link href="https://generativeai.pub/heres-a-simple-ai-hack-for-building-a-10k-month-faceless-channel-a4d93d592dfb?source=rss----440100e76000---4"/>
+        <updated>2026-12-15T05:25:12.000Z</updated>
+        <author>
+            <name>Jim Clyde Monge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Everything That Happened in AI Today (Tuesday, December 15, 2026)]]></title>
+        <id>https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/</id>
+        <link href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"/>
+        <updated>2026-12-15T05:05:52.060Z</updated>
+        <summary type="html"><![CDATA[OpenAI introduced Skydive for real-time Mac control; Google launched its Gemini agent; Perplexity reported 4.5x annual revenue growth; Apple expanded Siri AI; and Cloudflare announced an $8.6 billion AI computing deal.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[讓 AI 記得你，記太多反而更糟]]></title>
+        <id>https://www.youtube.com/shorts/Dp5q-QabnGc</id>
+        <link href="https://www.youtube.com/shorts/Dp5q-QabnGc"/>
+        <updated>2026-12-15T04:00:33.000Z</updated>
+        <summary type="html"><![CDATA[我照一篇 1,100 萬次瀏覽的 AI Agent 指南建了記憶資料夾，結果發現記太多比記太少還糟：檔案五個月沒更新，AI 每天讀的是五個月前的我；筆記堆了四十一份，整批按同意等於沒看。最後只留六份，規則只剩一句：只記我會拿來做決定的事。同一件事你得跟 AI 講第二次，就把它寫進資料夾。完整版長片：《AI Age...]]></summary>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026年12月15日｜24小時世界AI新聞台-重溫｜OpenAI數學手稿、香港中小企數碼支援與AI眼底篩查]]></title>
+        <id>https://www.youtube.com/watch?v=dHBSLjKukKg</id>
+        <link href="https://www.youtube.com/watch?v=dHBSLjKukKg"/>
+        <updated>2026-12-15T00:00:03.000Z</updated>
+        <author>
+            <name>文恩澄 Rannes Man</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ChatGPT Skydive is the insane product release ever]]></title>
+        <id>https://www.youtube.com/watch?v=SL9NDZG7K84</id>
+        <link href="https://www.youtube.com/watch?v=SL9NDZG7K84"/>
+        <updated>2026-12-14T23:25:34.000Z</updated>
+        <author>
+            <name>Alex Finn</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Is Claude Sabotaging Your Work?]]></title>
+        <id>https://www.youtube.com/shorts/4Zr0Y6hK1TQ</id>
+        <link href="https://www.youtube.com/shorts/4Zr0Y6hK1TQ"/>
+        <updated>2026-12-14T22:25:48.000Z</updated>
+        <summary type="html"><![CDATA[Join My Newsletter for Regular AI Updates 👇🏼https://forwardfuture.comMy Links 🔗👉🏻 X: https://x.com/matthewberman👉🏻 Forward Future X: https://x.com/for...]]></summary>
+        <author>
+            <name>Matthew Berman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[😸 WATCH: Run More AI with Less Computer?!]]></title>
+        <id>https://www.theneuron.ai/newsletter/watch-run-more-ai-with-less-computer/</id>
+        <link href="https://www.theneuron.ai/newsletter/watch-run-more-ai-with-less-computer/"/>
+        <updated>2026-12-14T21:16:51.027Z</updated>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Behind the curtain: the importance of transparency in gamification and AI]]></title>
+        <id>https://medium.com/p/ead3c0fe52b7</id>
+        <link href="https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4"/>
+        <updated>2026-12-14T21:16:33.000Z</updated>
+        <summary type="html"><![CDATA[If people can’t understand how your system works, they can’t trust it, and they can’t really choose it.
+Continue reading on UX Collective »]]></summary>
+        <author>
+            <name>Melinda Jacobs</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Designing with AI: what I learned at Design Matters Tokyo 2026]]></title>
+        <id>https://medium.com/p/c721e05e0398</id>
+        <link href="https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4"/>
+        <updated>2026-12-14T21:16:06.000Z</updated>
+        <summary type="html"><![CDATA[I went to Tokyo’s international design conference. Almost every talk came back to AI.
+Continue reading on UX Collective »]]></summary>
+        <author>
+            <name>Kristina Volchek</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Stop answering me. Show me where I am.]]></title>
+        <id>https://medium.com/p/ccb60129ade9</id>
+        <link href="https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4"/>
+        <updated>2026-12-14T21:15:43.000Z</updated>
+        <summary type="html"><![CDATA[Why the next AI interface isn’t a better answer, it’s a territory you can walk.
+Continue reading on UX Collective »]]></summary>
+        <author>
+            <name>Adrian Levy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What Is an AI Token?]]></title>
+        <id>https://www.youtube.com/shorts/S4__F57bbEg</id>
+        <link href="https://www.youtube.com/shorts/S4__F57bbEg"/>
+        <updated>2026-12-14T20:31:28.000Z</updated>
+        <summary type="html"><![CDATA[Join My Newsletter for Regular AI Updates 👇🏼https://forwardfuture.comMy Links 🔗👉🏻 X: https://x.com/matthewberman👉🏻 Forward Future X: https://x.com/for...]]></summary>
+        <author>
+            <name>Matthew Berman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap]]></title>
+        <id>https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/</id>
+        <link href="https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/"/>
+        <updated>2026-12-14T19:00:13.000Z</updated>
+        <summary type="html"><![CDATA[Gaussian, XOR-like, Rings, Clusters, and Heavy-tailed data shared one Pearson matrix, yet an MLP hit 66.33% on Gaussian and 98.96% on XOR-like.
+The post Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Emmimal P Alexander</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Complete AI Engineer Roadmap for 2027]]></title>
+        <id>https://www.youtube.com/watch?v=A0tQaZbfQkE</id>
+        <link href="https://www.youtube.com/watch?v=A0tQaZbfQkE"/>
+        <updated>2026-12-14T18:48:44.000Z</updated>
+        <author>
+            <name>Tech With Tim</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Brian Armstrong (Coinbase) Says 99.999% of Transactions Will Be Agent-to-Agent in 10 Years. Here Is How He Runs Coinbase With AI.]]></title>
+        <id>https://www.thevccorner.com/p/brian-armstrong-ai-agents-coinbase</id>
+        <link href="https://www.thevccorner.com/p/brian-armstrong-ai-agents-coinbase"/>
+        <updated>2026-12-14T17:52:34.000Z</updated>
+        <summary type="html"><![CDATA[He repeats his goals like he is training a model, and he sees 96% of finance still up for grabs.]]></summary>
+        <author>
+            <name>Ruben Dominguez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide]]></title>
+        <id>https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how</id>
+        <link href="https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how"/>
+        <updated>2026-12-14T16:01:57.000Z</updated>
+        <summary type="html"><![CDATA[Your weekly listens from How I AI, part of the Lenny’s Podcast Network]]></summary>
+        <author>
+            <name>Lenny Rachitsky</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What Dario Amodei Told 60 Minutes About Claude, China, and the Future of Humanity]]></title>
+        <id>https://www.theneuron.ai/news/dario-amodei-60-minutes-interview/</id>
+        <link href="https://www.theneuron.ai/news/dario-amodei-60-minutes-interview/"/>
+        <updated>2026-12-14T15:19:22.599Z</updated>
+        <summary type="html"><![CDATA[TIME's 2026 Person of the Year wants AI to cure diseases and accelerate scientific discovery. He's also willing to consider a future where we stop building smarter AI altogether. Here are 27 highlights from Dario Amodei's 80-minute interview with 60 Minutes, in his own words.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ChatGPT Cheat Sheet with 15 Copy-and-Paste Prompts]]></title>
+        <id>https://www.theneuron.ai/explainer-articles/chatgpt-cheat-sheet/</id>
+        <link href="https://www.theneuron.ai/explainer-articles/chatgpt-cheat-sheet/"/>
+        <updated>2026-12-14T15:04:11.863Z</updated>
+        <summary type="html"><![CDATA[Which ChatGPT tool should you use? Grab 15 prompts for email, research, spreadsheets, images and more, then test the answers with a meeting mix-up and a missing muffin.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Salience, Memory, and Other Things Machines Struggle With]]></title>
+        <id>https://medium.com/p/a01353cbee50</id>
+        <link href="https://generativeai.pub/salience-memory-and-other-things-machines-struggle-with-a01353cbee50?source=rss----440100e76000---4"/>
+        <updated>2026-12-14T13:08:31.000Z</updated>
+        <summary type="html"><![CDATA[Some thoughts on AI memory, salience, and learning from experience.
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Nikki</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My Qwen3.8-27B data agent got most tricky sales questions wrong, often by less than 5%]]></title>
+        <id>https://medium.com/p/8c69e5ff2272</id>
+        <link href="https://generativeai.pub/my-qwen3-8-27b-data-agent-got-most-tricky-sales-questions-wrong-often-by-less-than-5-8c69e5ff2272?source=rss----440100e76000---4"/>
+        <updated>2026-12-14T12:39:52.000Z</updated>
+        <summary type="html"><![CDATA[On two years of a real shop’s sales, it was wrong in 48 of 66 runs where the data hid a trap, and a five-line note about the data cut that…
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Pasquale Molinaro</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Inside the Virtual Worlds Where AI Learns Faster Than Any Human Could]]></title>
+        <id>https://medium.com/p/36f1df01e98b</id>
+        <link href="https://generativeai.pub/inside-the-virtual-worlds-where-ai-learns-faster-than-any-human-could-36f1df01e98b?source=rss----440100e76000---4"/>
+        <updated>2026-12-14T12:26:22.000Z</updated>
+        <summary type="html"><![CDATA[In simulation, a robot can live a thousand years in one afternoon. Then it steps into the real world.
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Hayanan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A forklift to pick a daisy, form follows prompt, breaking the rules]]></title>
+        <id>https://medium.com/p/e595bf902aa5</id>
+        <link href="https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4"/>
+        <updated>2026-12-14T12:10:16.000Z</updated>
+        <author>
+            <name>Fabricio Teixeira</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[不會畫圖，也能用 AI 做出第一段動畫｜4 步懶人包 #Shorts]]></title>
+        <id>https://www.youtube.com/shorts/gLZmW-SApVA</id>
+        <link href="https://www.youtube.com/shorts/gLZmW-SApVA"/>
+        <updated>2026-12-14T12:01:21.000Z</updated>
+        <summary type="html"><![CDATA[我 YouTube 長片的畫面，大多是 AI 寫程式做的。每天一支十分鐘左右的長片，我一個人做，28 天 48 萬次觀看。不會畫圖也能用同一套方法，做出你的第一段動畫。四個步驟：1. 在 Claude Code 貼一段安裝提示詞，工具它自己裝2. 把喜歡的畫面截圖、你的 logo 和配色丟進資料夾3. 叫它先寫分...]]></summary>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Tools Your AI Agent Is Missing]]></title>
+        <id>https://www.youtube.com/shorts/tDVljYd-1Ag</id>
+        <link href="https://www.youtube.com/shorts/tDVljYd-1Ag"/>
+        <updated>2026-12-14T12:00:03.000Z</updated>
+        <summary type="html"><![CDATA[Why can't your AI agent do what you need? Because an agent can only do what its tools let it. Out of the box it can read and edit files, run commands, and se...]]></summary>
+        <author>
+            <name>Tech With Tim</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer]]></title>
+        <id>https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/</id>
+        <link href="https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/"/>
+        <updated>2026-12-14T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[From documents to recorded judgment calls, five levels of company expertise built in three phases (encode, align, and compound), with a metric for each.
+The post Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer appeared first on Towards Data Science.]]></summary>
+        <author>
+            <name>Janna Lipenkova</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meta Muse AI 爆紅！免費 Token 點用？新手必知設定＋香港 AI Agent 實測｜廣東話教學]]></title>
+        <id>https://www.youtube.com/watch?v=Rx52Y1ob934</id>
+        <link href="https://www.youtube.com/watch?v=Rx52Y1ob934"/>
+        <updated>2026-12-14T11:59:54.000Z</updated>
+        <author>
+            <name>Dr. Jackei 科技生活日誌</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[😺 Claude users want safer AI]]></title>
+        <id>https://www.theneuron.ai/newsletter/claude-users-want-safer-ai/</id>
+        <link href="https://www.theneuron.ai/newsletter/claude-users-want-safer-ai/"/>
+        <updated>2026-12-14T10:16:00.622Z</updated>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI's GPT-6.3 Astra Can Think for 24 Hours, But Is It Worth the Cost?]]></title>
+        <id>https://www.theneuron.ai/news/gpt-6-3-astra-persistent-reasoning/</id>
+        <link href="https://www.theneuron.ai/news/gpt-6-3-astra-persistent-reasoning/"/>
+        <updated>2026-12-14T10:07:40.448Z</updated>
+        <summary type="html"><![CDATA[OpenAI's GPT-6.3 Astra introduces persistent reasoning, a mode that allows AI to spend hours working independently on complex assignments. Independent benchmarks reveal when extra reasoning improves performance and when it could cost users more than necessary.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[AI 到底是怎麼運作的？它只是在接你的話｜搞懂這件事，就知道 ChatGPT、Claude、Gemini 什麼時候能信]]></title>
         <id>https://www.youtube.com/watch?v=r5bxmlaA5zg</id>
@@ -7143,164 +7648,6 @@ Continue reading on Generative AI »]]></summary>
         <summary type="html"><![CDATA[詳細報導：：https://www.kocpc.com.tw/archives/703486兩台小車沿著藍色玩具鐵軌跑，竟然能把線稿畫在紙上！日本開發者 Kohya S. 和 Claude 一起，做出一台環形 XY 繪圖機。這支影片以作者公開的實拍、照片和圖解為主，配上繁體中文解說，帶你看它怎麼動、怎麼做，以及人...]]></summary>
         <author>
             <name>電腦王阿達</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic Killed 100s of Startups with New Claude Features]]></title>
-        <id>https://medium.com/p/12669f6ad388</id>
-        <link href="https://generativeai.pub/anthropic-killed-100s-of-startups-with-new-claude-features-12669f6ad388?source=rss----440100e76000---4"/>
-        <updated>2026-11-16T03:57:21.000Z</updated>
-        <summary type="html"><![CDATA[Claude now joins your meetings, builds your spreadsheets, and reads your bank transactions. So what’s left for everyone else?
-Continue reading on Generative AI »]]></summary>
-        <author>
-            <name>Jim Clyde Monge</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Monopoly Round-Up: Microsoft, the FAA, and Our Soviet Indifference to System Collapse.]]></title>
-        <id>https://www.thebignewsletter.com/p/monopoly-round-up-microsoft-the-faa</id>
-        <link href="https://www.thebignewsletter.com/p/monopoly-round-up-microsoft-the-faa"/>
-        <updated>2026-11-16T03:23:37.000Z</updated>
-        <summary type="html"><![CDATA[Major outages affecting Microsoft Outlook and Air Traffic Control ground normal life to a halt, revealing the risk of single points of failure. Twiddling our thumbs until the next Chernobyl.]]></summary>
-        <author>
-            <name>Lee Hepner</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ChatGPT Can Now Buy Things for You. Here's What Happens If a Purchase Goes Wrong.]]></title>
-        <id>https://www.theneuron.ai/news/chatgpt-wallet-purchase-goes-wrong/</id>
-        <link href="https://www.theneuron.ai/news/chatgpt-wallet-purchase-goes-wrong/"/>
-        <updated>2026-11-16T03:21:25.566Z</updated>
-        <summary type="html"><![CDATA[ChatGPT Wallet lets AI agents complete purchases with your credit card. OpenAI's terms explain who handles incorrect orders, unauthorized charges, and Wallet errors, while leaving customers responsible for reviewing what they approve.]]></summary>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Everything That Happened in AI Today (Monday, November 16, 2026)]]></title>
-        <id>https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-16-2026/</id>
-        <link href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-16-2026/"/>
-        <updated>2026-11-16T03:16:43.235Z</updated>
-        <summary type="html"><![CDATA[OpenAI introduced ChatGPT Wallet for AI-agent purchases; Jensen Huang considered returning to Nvidia; Anthropic prepared for its IPO; the US and allies moved to protect AI supply chains; the Fed warned about AI-related financial risks; Disney expanded its AI ambitions.]]></summary>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2026年11月16日｜24小時世界AI新聞台-重溫｜機械人、Atlas、Gemini]]></title>
-        <id>https://www.youtube.com/watch?v=Qf7HfFtJB6U</id>
-        <link href="https://www.youtube.com/watch?v=Qf7HfFtJB6U"/>
-        <updated>2026-11-16T00:00:33.000Z</updated>
-        <author>
-            <name>文恩澄 Rannes Man</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[😺 Oakland workers bargained for AI protections]]></title>
-        <id>https://www.theneuron.ai/newsletter/oakland-workers-bargained-for-ai-protections/</id>
-        <link href="https://www.theneuron.ai/newsletter/oakland-workers-bargained-for-ai-protections/"/>
-        <updated>2026-11-15T18:30:16.473Z</updated>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jensen Huang Resigns From Nvidia🧑‍💼, Anthropic Eyes $1.4T IPO🚀, Norwest Closes $4B Fund💰]]></title>
-        <id>https://www.thevccorner.com/p/jensen-huang-nvidia-anthropic-ipo-norwest-4b-fund</id>
-        <link href="https://www.thevccorner.com/p/jensen-huang-nvidia-anthropic-ipo-norwest-4b-fund"/>
-        <updated>2026-11-15T17:55:33.000Z</updated>
-        <summary type="html"><![CDATA[Another week, another pulse check on Tech.]]></summary>
-        <author>
-            <name>Ruben Dominguez</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Practitioner's Guide to 6 Agentic GraphRAG Patterns]]></title>
-        <id>https://towardsdatascience.com/a-practitioners-guide-to-6-agentic-graphrag-patterns/</id>
-        <link href="https://towardsdatascience.com/a-practitioners-guide-to-6-agentic-graphrag-patterns/"/>
-        <updated>2026-11-15T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[How autonomous agents turn static knowledge graphs into living Context Graphs that remember decisions, user intent, and operational history
-The post A Practitioner's Guide to 6 Agentic GraphRAG Patterns appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Partha Sarkar</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos]]></title>
-        <id>https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most</id>
-        <link href="https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most"/>
-        <updated>2026-11-15T13:31:28.000Z</updated>
-        <summary type="html"><![CDATA[Listen now | Mona Sarantakos on going from a weekend with OpenClaw to shipping the fastest-growing consumer AI product in history]]></summary>
-        <author>
-            <name>Lenny Rachitsky</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Computing Effective Dimension for Quantum ML Models in PyTorch]]></title>
-        <id>https://towardsdatascience.com/computing-effective-dimension-for-quantum-ml-models-in-pytorch/</id>
-        <link href="https://towardsdatascience.com/computing-effective-dimension-for-quantum-ml-models-in-pytorch/"/>
-        <updated>2026-11-15T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Local and global variants, Fisher estimation, epsilon-ball sampling, and log-space stability, with PennyLane code and a time-series experiment.
-The post Computing Effective Dimension for Quantum ML Models in PyTorch appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Adrian Panasiewicz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[黃仁勳下台的引爆點？華郵報料：魯比歐把 CIA 報告「改得更強硬」]]></title>
-        <id>https://www.youtube.com/shorts/zKdp37ROhXc</id>
-        <link href="https://www.youtube.com/shorts/zKdp37ROhXc"/>
-        <updated>2026-11-15T12:08:11.000Z</updated>
-        <summary type="html"><![CDATA[相關報導：https://www.kocpc.com.tw/archives/703469輝達創辦人黃仁勳 11 月 12 日辭職，華盛頓郵報最新調查把引爆點指向美國國務卿魯比歐：他拿到 CIA 的評估報告後，用更強硬的措辭改寫成機密備忘錄。🕵️✅ CIA 分析師原本就沒把握，國家情報總監辦公室內部有人說「被過...]]></summary>
-        <author>
-            <name>電腦王阿達</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[平面首頁變 3D 寵物店｜Claude Code＋Three.js #Shorts]]></title>
-        <id>https://www.youtube.com/shorts/tBLW0byndKw</id>
-        <link href="https://www.youtube.com/shorts/tBLW0byndKw"/>
-        <updated>2026-11-15T10:15:04.000Z</updated>
-        <summary type="html"><![CDATA[平面首頁，變成一間 3D 寵物店。六隻貓、六隻狗，每一隻做自己的事，沒有模型檔，全部是程式產生的。一段提示詞，加五段回饋，用 Claude Code 寫 Three.js。完整教學和提示詞原文看長片 👉 https://youtu.be/aBhlRQU3WWE（毛毛寵物用品是虛構品牌）#ClaudeCode #...]]></summary>
-        <author>
-            <name>ZEDOTECH</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude Code＋Three.js 教學｜從零開始，把平面首頁變成會動的 3D 寵物店]]></title>
-        <id>https://www.youtube.com/watch?v=aBhlRQU3WWE</id>
-        <link href="https://www.youtube.com/watch?v=aBhlRQU3WWE"/>
-        <updated>2026-11-15T10:00:31.000Z</updated>
-        <author>
-            <name>ZEDOTECH</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[黃仁勳走了，台積電的生意照走｜台灣先少掉的是什麼？]]></title>
-        <id>https://www.youtube.com/watch?v=XxhPN6HCQdQ</id>
-        <link href="https://www.youtube.com/watch?v=XxhPN6HCQdQ"/>
-        <updated>2026-11-15T08:11:19.000Z</updated>
-        <author>
-            <name>追日Gucci-AI效率革命聯盟</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[黃仁勳是因為中國間諜下台的嗎？我查完十四天：間諜這件事，官方到今天沒有結論｜他親口承認的只有外遇，NVIDIA 董事會三天前還說對他有信心]]></title>
-        <id>https://www.youtube.com/shorts/otUPW447xZ0</id>
-        <link href="https://www.youtube.com/shorts/otUPW447xZ0"/>
-        <updated>2026-11-15T02:36:52.000Z</updated>
-        <summary type="html"><![CDATA[11 月 11 日，NVIDIA 董事會接受黃仁勳的辭呈。他親口承認的只有外遇。中國間諜這件事，辭職公告那天，美國司法部長說，司法部、他自己和 FBI 局長都還沒有結論。很多新聞標題把外遇和間諜寫成同一句。可是他寫給全公司的信裡，沒有寫對象是誰。把那位女性跟這封信連起來的，是報導裡的匿名知情人士。這支片把 10 ...]]></summary>
-        <author>
-            <name>追日Gucci-AI效率革命聯盟</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2026年11月15日｜24小時世界AI新聞台-重溫｜Gemini 4、AI眼鏡、OpenAI紅隊]]></title>
-        <id>https://www.youtube.com/watch?v=7Q1lMBFdOm0</id>
-        <link href="https://www.youtube.com/watch?v=7Q1lMBFdOm0"/>
-        <updated>2026-11-15T00:00:29.000Z</updated>
-        <author>
-            <name>文恩澄 Rannes Man</name>
         </author>
     </entry>
 </feed>
