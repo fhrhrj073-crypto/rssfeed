@@ -2,10 +2,255 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fhrhrj073-crypto.github.io/rssfeed/index.html</id>
     <title>OpenClaw 學習資源</title>
-    <updated>2026-12-15T17:08:28.002Z</updated>
+    <updated>2026-12-16T10:22:04.210Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://fhrhrj073-crypto.github.io/rssfeed/index.html"/>
     <link rel="self" href="https://fhrhrj073-crypto.github.io/rssfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[4 Unusual Ways People Use GPT-6.3 Astra]]></title>
+        <id>https://medium.com/p/b45dc0ea1547</id>
+        <link href="https://generativeai.pub/4-unusual-ways-people-use-gpt-6-3-astra-b45dc0ea1547?source=rss----440100e76000---4"/>
+        <updated>2026-12-16T10:03:03.000Z</updated>
+        <summary type="html"><![CDATA[AI can now diagnose a car problem from an audio recording.
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Jim Clyde Monge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[鋼鐵人的 Jarvis 免費裝進 Mac｜信和行程，打一行指令就整理成中文簡報]]></title>
+        <id>https://www.youtube.com/shorts/tblxmlKvSqM</id>
+        <link href="https://www.youtube.com/shorts/tblxmlKvSqM"/>
+        <updated>2026-12-16T10:00:46.000Z</updated>
+        <summary type="html"><![CDATA[鋼鐵人的 Jarvis，現在有免費版，可以裝在你自己的電腦上。它叫 OpenJarvis，史丹佛的研究團隊做的，開源。連上 Gmail 和行事曆之後，打一行指令，它就把今天的信和行程整理成一段中文簡報，還能產生中文語音。三個步驟：1. 安裝：貼一行指令2. 連上 Gmail 和行事曆：最麻煩的一步，要到 Goog...]]></summary>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI 真能遮紙猜字、搖骰猜點、瞳孔讀密碼？GPT-6.3 Astra 變隱私破解神器？12 支全網爆紅實測逐一打假拆解！]]></title>
+        <id>https://www.youtube.com/watch?v=y-Fu-vOGcnI</id>
+        <link href="https://www.youtube.com/watch?v=y-Fu-vOGcnI"/>
+        <updated>2026-12-16T09:14:08.000Z</updated>
+        <author>
+            <name>電腦王阿達</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why RAG misses facts in meeting transcripts]]></title>
+        <id>https://medium.com/p/78049e7d1674</id>
+        <link href="https://generativeai.pub/why-rag-misses-facts-in-meeting-transcripts-78049e7d1674?source=rss----440100e76000---4"/>
+        <updated>2026-12-16T08:19:42.000Z</updated>
+        <summary type="html"><![CDATA[RAG over meeting transcripts: cited answers held up while search served about half the passages needed.
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Rakesh Patel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google's Lyria 4 Can Rewrite a Song Without Starting Over]]></title>
+        <id>https://www.theneuron.ai/news/google-lyria-4-rewrite-song-without-starting-over/</id>
+        <link href="https://www.theneuron.ai/news/google-lyria-4-rewrite-song-without-starting-over/"/>
+        <updated>2026-12-16T08:13:19.983Z</updated>
+        <summary type="html"><![CDATA[Google's Lyria 4 lets musicians replace instruments, rewrite lyrics, and revise parts of a song while keeping the rest intact. Here's how the AI music model works, where to try it, and what it means for musicians and copyright ownership.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Teddy Bear Under the Tree Is Listening]]></title>
+        <id>https://medium.com/p/2c1757f4b331</id>
+        <link href="https://generativeai.pub/the-teddy-bear-under-the-tree-is-listening-2c1757f4b331?source=rss----440100e76000---4"/>
+        <updated>2026-12-16T08:08:41.000Z</updated>
+        <summary type="html"><![CDATA[Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Delini</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[同一題問 AI 兩次，答案為什麼不一樣？因為它是用抽的]]></title>
+        <id>https://www.youtube.com/shorts/Ha19IFeoUIQ</id>
+        <link href="https://www.youtube.com/shorts/Ha19IFeoUIQ"/>
+        <updated>2026-12-16T08:00:28.000Z</updated>
+        <summary type="html"><![CDATA[同一個問題問 AI 兩次，兩次答案不一樣，它沒有在亂答。AI 是一個字一個字猜出來的，每次先算出下一個字的機率再挑一個，而且是用抽的，像轉盤一樣，不一定抽到機率最高的那個。知道這點，用法就不一樣：不滿意就叫它再寫一次；兩次講的事實對不起來，就是該自己查的訊號；要它每次照同一個樣子交，就把格式寫死，再貼一份範例給它...]]></summary>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI isn’t to blame. The people who own it are.]]></title>
+        <id>https://medium.com/p/919b53be234f</id>
+        <link href="https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4"/>
+        <updated>2026-12-16T07:34:32.000Z</updated>
+        <author>
+            <name>Allison Biesboer</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Did OpenAI Really Solve a Million-Dollar Math Problem?]]></title>
+        <id>https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/</id>
+        <link href="https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/"/>
+        <updated>2026-12-16T06:55:28.118Z</updated>
+        <summary type="html"><![CDATA[OpenAI says its AI has solved Beal's Conjecture, a math problem that has stumped researchers since 1993. An MIT mathematician independently checked the formal proof, but there's still more work to do before anyone collects the $1 million prize.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[🔴 AI新聞直播｜24小時 世界AI新聞台：過去24小時重點消息，每小時更新輪播｜廣東話]]></title>
+        <id>https://www.youtube.com/watch?v=A24gK_GmslU</id>
+        <link href="https://www.youtube.com/watch?v=A24gK_GmslU"/>
+        <updated>2026-12-16T06:24:11.000Z</updated>
+        <author>
+            <name>文恩澄 Rannes Man</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[同一件事每次重教 AI？做完叫它自己寫成說明書]]></title>
+        <id>https://www.youtube.com/shorts/x7tLczWgCKk</id>
+        <link href="https://www.youtube.com/shorts/x7tLczWgCKk"/>
+        <updated>2026-12-16T04:01:49.000Z</updated>
+        <summary type="html"><![CDATA[要 AI 照你的做法做事，最省事的是讓 AI 自己寫 Skill：先跟它把事情做一遍，做錯就糾正，再請它把剛剛的做法寫成一頁說明，裡面要有什麼時候用、照順序的步驟、交件前檢查，和你糾正過的每一條。之後每糾正一次，說明就多一行。怎麼知道寫好了？開一個全新的對話，只給這份說明，它做得出來就算完成。完整版長片：《AI ...]]></summary>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Baku Lets AI Agents Use Blender Without a Screen]]></title>
+        <id>https://www.youtube.com/shorts/3RYwYFE9U_I</id>
+        <link href="https://www.youtube.com/shorts/3RYwYFE9U_I"/>
+        <updated>2026-12-16T03:05:52.000Z</updated>
+        <summary type="html"><![CDATA[Join My Newsletter for Regular AI Updates 👇🏼https://forwardfuture.comMy Links 🔗👉🏻 X: https://x.com/matthewberman👉🏻 Forward Future X: https://x.com/for...]]></summary>
+        <author>
+            <name>Matthew Berman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Make a Matching Winter Anime Profile Picture and Banner]]></title>
+        <id>https://medium.com/p/ae69a0d477a0</id>
+        <link href="https://generativeai.pub/how-to-make-a-matching-winter-anime-profile-picture-and-banner-ae69a0d477a0?source=rss----440100e76000---4"/>
+        <updated>2026-12-16T01:15:56.000Z</updated>
+        <author>
+            <name>Jim Clyde Monge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[An AI Agent Backdoored 81 US Government Servers in 13 Hours. Most Belonged to Cities and Counties]]></title>
+        <id>https://medium.com/p/bb2bfc706995</id>
+        <link href="https://generativeai.pub/an-ai-agent-backdoored-81-us-government-servers-in-13-hours-most-belonged-to-cities-and-counties-bb2bfc706995?source=rss----440100e76000---4"/>
+        <updated>2026-12-16T00:55:38.000Z</updated>
+        <summary type="html"><![CDATA[The NemesIIS campaign got in within about a day of Microsoft’s patch. The exploit was public, and the tools were old. What the AI agent…
+Continue reading on Generative AI »]]></summary>
+        <author>
+            <name>Aya Mahmoud</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI 給你的研究可能根本不存在｜紐約律師交了六份假判決，被罰五千美元]]></title>
+        <id>https://www.youtube.com/shorts/vPFZfcWNigo</id>
+        <link href="https://www.youtube.com/shorts/vPFZfcWNigo"/>
+        <updated>2026-12-16T00:02:27.000Z</updated>
+        <summary type="html"><![CDATA[你請 AI 找資料，它給你三篇研究，作者、年份、期刊都有，其中一篇根本查不到。2023 年紐約一位律師就把 ChatGPT 編出的六份判決交給了法院，最後被罰五千美元。它沒有在資料庫裡查答案，是一個字一個字猜，接上看起來最像的字；而替模型打分數的測驗多半只看答對幾題，說「我不知道」拿零分。所以數字、法條、人名和連...]]></summary>
+        <author>
+            <name>追日Gucci-AI效率革命聯盟</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026年12月16日｜24小時世界AI新聞台-重溫｜首爾自駕的士、OpenClaw Mac 更新與 AI 漫畫壓縮]]></title>
+        <id>https://www.youtube.com/watch?v=myrN37LmtwA</id>
+        <link href="https://www.youtube.com/watch?v=myrN37LmtwA"/>
+        <updated>2026-12-16T00:00:11.000Z</updated>
+        <author>
+            <name>文恩澄 Rannes Man</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[It's over. ChatGPT Skydive is AGI.]]></title>
+        <id>https://www.youtube.com/watch?v=8V-f9Eka0rM</id>
+        <link href="https://www.youtube.com/watch?v=8V-f9Eka0rM"/>
+        <updated>2026-12-15T23:43:34.000Z</updated>
+        <author>
+            <name>Alex Finn</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How a 40-year-old design solution can help a new AI problem]]></title>
+        <id>https://medium.com/p/c15fd3f0965f</id>
+        <link href="https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4"/>
+        <updated>2026-12-15T23:08:20.000Z</updated>
+        <summary type="html"><![CDATA[Continue reading on UX Collective »]]></summary>
+        <author>
+            <name>Kai Wong</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Human-in-the-loop AI needs more than an “Approve” button]]></title>
+        <id>https://medium.com/p/682a1b9e45d3</id>
+        <link href="https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4"/>
+        <updated>2026-12-15T23:04:51.000Z</updated>
+        <author>
+            <name>Arin Bhowmick</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GTA 6 and what AI doesn’t design]]></title>
+        <id>https://medium.com/p/3ef7e2210675</id>
+        <link href="https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4"/>
+        <updated>2026-12-15T23:04:40.000Z</updated>
+        <author>
+            <name>Nassos Kappa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How xQc Uses Rage Prompting to Build a Game With AI]]></title>
+        <id>https://www.youtube.com/shorts/vyXBWkpPApE</id>
+        <link href="https://www.youtube.com/shorts/vyXBWkpPApE"/>
+        <updated>2026-12-15T20:16:51.000Z</updated>
+        <summary type="html"><![CDATA[Join My Newsletter for Regular AI Updates 👇🏼https://forwardfuture.comMy Links 🔗👉🏻 X: https://x.com/matthewberman👉🏻 Forward Future X: https://x.com/for...]]></summary>
+        <author>
+            <name>Matthew Berman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I want your feedback]]></title>
+        <id>https://www.lennysnewsletter.com/p/we-want-your-feedback</id>
+        <link href="https://www.lennysnewsletter.com/p/we-want-your-feedback"/>
+        <updated>2026-12-15T20:02:30.000Z</updated>
+        <summary type="html"><![CDATA[Take the 2026 readers’ survey—fabulous prizes await!]]></summary>
+        <author>
+            <name>Lenny Rachitsky</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Let Grok Bot Run My Day]]></title>
+        <id>https://www.youtube.com/shorts/JdnGMEeDGjQ</id>
+        <link href="https://www.youtube.com/shorts/JdnGMEeDGjQ"/>
+        <updated>2026-12-15T18:48:07.000Z</updated>
+        <summary type="html"><![CDATA[Try Grok Bot 👉 https://x.ai/bot?utm_source=youtube&utm_medium=short-form-video&utm_campaign=grok-bot&utm_content=matthew-berman-short-1I get to play with pr...]]></summary>
+        <author>
+            <name>Matthew Berman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[VCs Copy the Best Founder Memos Into Their IC Memos. Here Is Our Memo Kit and the 13 Memos Behind It]]></title>
+        <id>https://www.thevccorner.com/p/investment-memo-template-vc-ic-memo-examples-2026</id>
+        <link href="https://www.thevccorner.com/p/investment-memo-template-vc-ic-memo-examples-2026"/>
+        <updated>2026-12-15T17:15:21.000Z</updated>
+        <summary type="html"><![CDATA[Founders write a memo that VCs copy into their IC memos. Our kit has the founder template, the GR Angel format and 13 real memos from 1977 to 2026.]]></summary>
+        <author>
+            <name>Ruben Dominguez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Everything That Happened in AI Today (Wednesday, December 16, 2026)]]></title>
+        <id>https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/</id>
+        <link href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Anthropic reports 43,000 agents working at once; OpenAI claims a proof of Beal's Conjecture; Google shows Gemini 4 advancing science and launches Lyria 4; three AI companies expose a Russian recruitment scheme; and Washington debates AI oversight.]]></summary>
+        <author>
+            <name>The Neuron</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How AI Helped Cut Nearly an Hour Off the NYC Subway Challenge Record]]></title>
         <id>https://www.theneuron.ai/news/ai-nyc-subway-challenge-record/</id>
@@ -7411,243 +7656,6 @@ Continue reading on Generative AI »]]></summary>
         <updated>2026-11-17T00:00:13.000Z</updated>
         <author>
             <name>文恩澄 Rannes Man</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why bother paying for software anymore?]]></title>
-        <id>https://medium.com/p/e1f76093f772</id>
-        <link href="https://uxdesign.cc/why-bother-paying-for-software-anymore-e1f76093f772?source=rss----138adf9c44c---4"/>
-        <updated>2026-11-16T21:27:14.000Z</updated>
-        <summary type="html"><![CDATA[And why design is the answer AI bros didn’t expect.
-Continue reading on UX Collective »]]></summary>
-        <author>
-            <name>Ed Orozco</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[UI edge cases: A reference guide]]></title>
-        <id>https://medium.com/p/e778061588ef</id>
-        <link href="https://uxdesign.cc/ui-edge-cases-a-reference-guide-e778061588ef?source=rss----138adf9c44c---4"/>
-        <updated>2026-11-16T21:20:24.000Z</updated>
-        <author>
-            <name>Adir SL</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Box CEO Explains How AI Is Changing Software]]></title>
-        <id>https://www.youtube.com/watch?v=kMdHCyAnNHA</id>
-        <link href="https://www.youtube.com/watch?v=kMdHCyAnNHA"/>
-        <updated>2026-11-16T17:42:57.000Z</updated>
-        <author>
-            <name>Matthew Berman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Let an AI Company Run Itself for 7 Days (Real Results)]]></title>
-        <id>https://www.youtube.com/watch?v=DweFQOPbCz0</id>
-        <link href="https://www.youtube.com/watch?v=DweFQOPbCz0"/>
-        <updated>2026-11-16T17:03:05.000Z</updated>
-        <author>
-            <name>Tech With Tim</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[After 10 Heads in a Row, Small LLMs Bet Up to 82% on an 11th]]></title>
-        <id>https://towardsdatascience.com/after-10-heads-in-a-row-small-llms-bet-up-to-82-on-an-11th/</id>
-        <link href="https://towardsdatascience.com/after-10-heads-in-a-row-small-llms-bet-up-to-82-on-an-11th/"/>
-        <updated>2026-11-16T16:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Telling eight base and instruction-tuned open models that the coin is fair and the flips are independent trims their streak bias by only a few points.
-The post After 10 Heads in a Row, Small LLMs Bet Up to 82% on an 11th appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Utkarsh Mangal</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[🎙️ How I AI: Fable 5.2 Review + How I fight token fraud as a solo founder + Building a Claude Code family OS]]></title>
-        <id>https://www.lennysnewsletter.com/p/how-i-ai-fable-52-review-how-i-fight</id>
-        <link href="https://www.lennysnewsletter.com/p/how-i-ai-fable-52-review-how-i-fight"/>
-        <updated>2026-11-16T16:02:55.000Z</updated>
-        <summary type="html"><![CDATA[Your weekly listens from How I AI, part of the Lenny's Podcast Network]]></summary>
-        <author>
-            <name>Lenny Rachitsky</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Human in the Loop AI Oversight Fails and How to Fix It]]></title>
-        <id>https://towardsdatascience.com/why-human-in-the-loop-ai-oversight-fails-and-how-to-fix-it/</id>
-        <link href="https://towardsdatascience.com/why-human-in-the-loop-ai-oversight-fails-and-how-to-fix-it/"/>
-        <updated>2026-11-16T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Kahneman's System 1 and System 2, plus the ODPS, ODCS, and Ossie standards, show how to wake reviewers up only when a check fails.
-The post Why Human in the Loop AI Oversight Fails and How to Fix It appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Corné Potgieter</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[用 Switch 2 操控特斯拉！研究員把掌機變成 Tesla 控制介面]]></title>
-        <id>https://www.youtube.com/shorts/3FUYdtIbDwg</id>
-        <link href="https://www.youtube.com/shorts/3FUYdtIbDwg"/>
-        <updated>2026-11-16T14:49:13.000Z</updated>
-        <summary type="html"><![CDATA[遊戲機搖桿一推，真實方向盤就跟著轉！汽車資安研究員 Matthew KuKanich（Reddit：u/Martarts）公開了自己的 Switch 2 車輛控制展示。本片以同一 Reddit 示範的作者官網備份為主要畫面，搭配原介面放大、繁體中文解說及訊息流程圖解。車子在這段示範裡保持停放；作者列出的油門、煞車...]]></summary>
-        <author>
-            <name>電腦王阿達</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Avoid AI Replacement as an Analytics Professional in 2027]]></title>
-        <id>https://towardsdatascience.com/how-to-avoid-ai-replacement-as-an-analytics-professional-in-2027/</id>
-        <link href="https://towardsdatascience.com/how-to-avoid-ai-replacement-as-an-analytics-professional-in-2027/"/>
-        <updated>2026-11-16T13:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Lessons from manufacturing and logistics projects: follow data from input to output, then turn vague requests into deterministic tools teams trust.
-The post How to Avoid AI Replacement as an Analytics Professional in 2027 appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Samir Saci</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How I fight token fraud as a solo founder]]></title>
-        <id>https://www.lennysnewsletter.com/p/how-i-fight-token-fraud-as-a-solo</id>
-        <link href="https://www.lennysnewsletter.com/p/how-i-fight-token-fraud-as-a-solo"/>
-        <updated>2026-11-16T13:04:09.000Z</updated>
-        <summary type="html"><![CDATA[Watch now (40 mins) | 🎙️ After losing tens of thousands of dollars to token fraud, I walk through six attack patterns, the defenses I built, and why I killed free trials]]></summary>
-        <author>
-            <name>Claire Vo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Before you ship your Wrapped, Schrödinger’s Nvidia, Infinite tokens]]></title>
-        <id>https://medium.com/p/64a9160bd2eb</id>
-        <link href="https://uxdesign.cc/before-you-ship-your-wrapped-schr%C3%B6dingers-nvidia-infinite-tokens-64a9160bd2eb?source=rss----138adf9c44c---4"/>
-        <updated>2026-11-16T12:17:08.000Z</updated>
-        <author>
-            <name>Fabricio Teixeira</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The trash robot that doesn’t pick up, but hands out]]></title>
-        <id>https://medium.com/p/9f599d49f8d0</id>
-        <link href="https://uxdesign.cc/the-trash-robot-that-doesnt-pick-up-but-hands-out-9f599d49f8d0?source=rss----138adf9c44c---4"/>
-        <updated>2026-11-16T12:16:15.000Z</updated>
-        <summary type="html"><![CDATA[On kawaii, embarrassment, and designing to invite
-Continue reading on UX Collective »]]></summary>
-        <author>
-            <name>Hiroshi Sato / 佐藤 仁</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Yuri Milner Backed Every YC Startup in 2011. Investors Who Index YC Made a 5x Median]]></title>
-        <id>https://www.thevccorner.com/p/invest-in-y-combinator-startups-yc-index-playbook-2026</id>
-        <link href="https://www.thevccorner.com/p/invest-in-y-combinator-startups-yc-index-playbook-2026"/>
-        <updated>2026-11-16T12:05:58.000Z</updated>
-        <summary type="html"><![CDATA[7 ways in, the portfolio math and a 10-point Demo Day checklist, ready before the December 2 Demo Day.]]></summary>
-        <author>
-            <name>Ruben Dominguez</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Ultimate Beginner’s Guide to Higgsfield AI]]></title>
-        <id>https://www.youtube.com/watch?v=vUr95tjMedQ</id>
-        <link href="https://www.youtube.com/watch?v=vUr95tjMedQ"/>
-        <updated>2026-11-16T12:00:24.000Z</updated>
-        <author>
-            <name>Metics Media</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Local LLMs Handle Textbook RAG but Fail on New Research Papers]]></title>
-        <id>https://towardsdatascience.com/local-llms-handle-textbook-rag-but-fail-on-new-research-papers/</id>
-        <link href="https://towardsdatascience.com/local-llms-handle-textbook-rag-but-fail-on-new-research-papers/"/>
-        <updated>2026-11-16T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Five setups, one blind grading pack: textbook scores ran 12 to 20 of 20, but a paper published this year dropped them to 0 to 9 of 15.
-The post Local LLMs Handle Textbook RAG but Fail on New Research Papers appeared first on Towards Data Science.]]></summary>
-        <author>
-            <name>Waleed Esmail</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[簡報、報價單、網站，風格全一致！Claude 設計系統 #Shorts]]></title>
-        <id>https://www.youtube.com/shorts/XlsRGv7WnZg</id>
-        <link href="https://www.youtube.com/shorts/XlsRGv7WnZg"/>
-        <updated>2026-11-16T10:15:35.000Z</updated>
-        <summary type="html"><![CDATA[https://youtu.be/nOPlAB2rgJw請 AI 做簡報，風格每次都不一樣。把官網交給 Claude，做出一份設計系統，之後的簡報、PDF 報價單、網站，都用這一份設計系統。完整做法、提示詞（整理版）和實測看長片。（報價單的客戶和金額是虛構的）#ClaudeDesign #設計系統 #Shorts...]]></summary>
-        <author>
-            <name>ZEDOTECH</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[美國禁賣的 NVIDIA 晶片進了中國多少？連台灣都起訴了人，總數還是沒有人算得出來｜檢方說 74 台 AI 伺服器從台灣到了中國]]></title>
-        <id>https://www.youtube.com/watch?v=MgFU_uulWTY</id>
-        <link href="https://www.youtube.com/watch?v=MgFU_uulWTY"/>
-        <updated>2026-11-16T10:00:34.000Z</updated>
-        <author>
-            <name>追日Gucci-AI效率革命聯盟</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude Design 教學｜拿官網做出設計系統，簡報、PDF 報價單、網站風格全部一致]]></title>
-        <id>https://www.youtube.com/watch?v=nOPlAB2rgJw</id>
-        <link href="https://www.youtube.com/watch?v=nOPlAB2rgJw"/>
-        <updated>2026-11-16T10:00:27.000Z</updated>
-        <author>
-            <name>ZEDOTECH</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[😺 Nvidia reportedly supplied China via Asia]]></title>
-        <id>https://www.theneuron.ai/newsletter/nvidia-reportedly-supplied-china-via-asia/</id>
-        <link href="https://www.theneuron.ai/newsletter/nvidia-reportedly-supplied-china-via-asia/"/>
-        <updated>2026-11-16T10:00:24.214Z</updated>
-        <author>
-            <name>The Neuron</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[5 個讓 AI 幫你做簡報的 Skills #ai #skills #aiagents]]></title>
-        <id>https://www.youtube.com/shorts/XX66ZxzgZ0M</id>
-        <link href="https://www.youtube.com/shorts/XX66ZxzgZ0M"/>
-        <updated>2026-11-16T09:00:13.000Z</updated>
-        <summary type="html"><![CDATA[要寄給客戶改的簡報選 PPT Master，自己上台講選 frontend-slides；歸藏 PPT 和大師 PPT 是 AGPL 授權，改過再架成服務給人用要公開原始碼。#ai #skills #aiagents #claudecode #簡報]]></summary>
-        <author>
-            <name>追日Gucci-AI效率革命聯盟</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude Code Used 5 Different Greens in My App. Design Tokens Fixed It.]]></title>
-        <id>https://medium.com/p/5df8085a0a63</id>
-        <link href="https://generativeai.pub/claude-code-used-5-different-greens-in-my-app-design-tokens-fixed-it-5df8085a0a63?source=rss----440100e76000---4"/>
-        <updated>2026-11-16T08:25:21.000Z</updated>
-        <summary type="html"><![CDATA[Figma variables to CSS, one Tailwind line that deletes the default palette, and an 8-line audit that runs after every edit.
-Continue reading on Generative AI »]]></summary>
-        <author>
-            <name>Koyote Wrakoon</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Topview Releases T1 Video Model. On Par with Seedance 2.5 But Way Cheaper]]></title>
-        <id>https://medium.com/p/95cfced17f28</id>
-        <link href="https://generativeai.pub/topview-releases-t1-video-model-on-par-with-seedance-2-5-but-way-cheaper-95cfced17f28?source=rss----440100e76000---4"/>
-        <updated>2026-11-16T08:15:40.000Z</updated>
-        <author>
-            <name>Jim Clyde Monge</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Intelligent LLM Routing: Does It Really Deliver on Its Promise?]]></title>
-        <id>https://medium.com/p/e1d14236a85d</id>
-        <link href="https://generativeai.pub/intelligent-llm-routing-does-it-really-deliver-on-its-promise-e1d14236a85d?source=rss----440100e76000---4"/>
-        <updated>2026-11-16T05:51:45.000Z</updated>
-        <author>
-            <name>vijay poluri</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[超神！日本知名開發者和 Claude 用玩具火車軌道打造環形繪圖機]]></title>
-        <id>https://www.youtube.com/shorts/CkJ-sa4ofE4</id>
-        <link href="https://www.youtube.com/shorts/CkJ-sa4ofE4"/>
-        <updated>2026-11-16T05:32:55.000Z</updated>
-        <summary type="html"><![CDATA[詳細報導：：https://www.kocpc.com.tw/archives/703486兩台小車沿著藍色玩具鐵軌跑，竟然能把線稿畫在紙上！日本開發者 Kohya S. 和 Claude 一起，做出一台環形 XY 繪圖機。這支影片以作者公開的實拍、照片和圖解為主，配上繁體中文解說，帶你看它怎麼動、怎麼做，以及人...]]></summary>
-        <author>
-            <name>電腦王阿達</name>
         </author>
     </entry>
 </feed>
